@@ -1,273 +1,263 @@
-# Raw feed pull — 2026-12-01 07:29 UTC
+# Raw feed pull — 2026-12-03 08:26 UTC
 
 - Window: last 14h
 - Feeds: 26 (26 ok, 0 empty, 0 error)
-- Items kept after dedup: 30 (seen-skipped: 0, near-dup-skipped: 0)
+- Items kept after dedup: 29 (seen-skipped: 0, near-dup-skipped: 0)
 
 ## Feed health
 
-- [OK] The Hacker News (6 items)
-- [OK] BleepingComputer (4 items)
+- [OK] The Hacker News (3 items)
+- [OK] BleepingComputer (6 items)
 - [OK] Krebs on Security (0 items)
-- [OK] Dark Reading (4 items)
-- [OK] The Record (Recorded Future) (2 items)
-- [OK] SecurityWeek (4 items)
-- [OK] SentinelOne Labs (0 items)
+- [OK] Dark Reading (2 items)
+- [OK] The Record (Recorded Future) (3 items)
+- [OK] SecurityWeek (0 items)
+- [OK] SentinelOne Labs (1 items)
 - [OK] Cisco Talos (0 items)
 - [OK] Unit 42 (Palo Alto) (1 items)
 - [OK] Flashpoint (1 items)
 - [OK] PortSwigger Research (0 items)
 - [OK] Trail of Bits (0 items)
 - [OK] Google Project Zero (0 items)
-- [OK] Securelist (Kaspersky GReAT) (0 items)
-- [OK] OpenAI Blog (0 items)
+- [OK] Securelist (Kaspersky GReAT) (1 items)
+- [OK] OpenAI Blog (2 items)
 - [OK] Google DeepMind (0 items)
 - [OK] Google AI Blog (0 items)
 - [OK] Hugging Face Blog (1 items)
-- [OK] TechCrunch AI (2 items)
-- [OK] Simon Willison (1 items)
+- [OK] TechCrunch AI (3 items)
+- [OK] Simon Willison (3 items)
 - [OK] Lilian Weng (OpenAI) (0 items)
-- [OK] The Verge AI (3 items)
-- [OK] AWS Security Blog (0 items)
-- [OK] AWS News Blog (1 items)
+- [OK] The Verge AI (1 items)
+- [OK] AWS Security Blog (1 items)
+- [OK] AWS News Blog (0 items)
 - [OK] Google Cloud Security (0 items)
 - [OK] CISA Alerts (0 items)
 
 ## Items
 
-### 1. Xerox replacing UK printer QR labels after old domain serves porn
+### 1. Microsoft: Recent Windows updates cause boot issues on some PCs
 - Section: Cybersecurity — Primary
 - Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/
-- Published: 2026-12-01T07:00:00+00:00
-- Summary: Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]
+- URL: https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/
+- Published: 2026-12-03T07:25:58+00:00
+- Summary: Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]
 
-### 2. Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/
-- Published: 2026-12-01T06:56:20+00:00
-- Summary: Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards.
-The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek.
-
-### 3. Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack
+### 2. NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries
 - Section: Cybersecurity — Primary
 - Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html
-- Published: 2026-12-01T06:26:48+00:00
-- Summary: A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools.
+- URL: https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html
+- Published: 2026-12-03T07:03:36+00:00
+- Summary: The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.
 
-Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister
+Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic systems in use today, the agency said, calling the development "a significant threat to
 
-### 4. Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
-- Published: 2026-12-01T06:20:22+00:00
-- Summary: Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress.
-
-The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more
-
-### 5. Google to Let Users Stop AI Training on Their Data Without Losing Search History
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html
-- Published: 2026-12-01T05:27:31+00:00
-- Summary: Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled.
-
-"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search
-
-### 6. Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html
-- Published: 2026-12-01T05:10:24+00:00
-- Summary: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-
-The vulnerabilities are listed below -
-
-
-  CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator
-
-### 7. AWS builds new paths from idea to app for developers
-- Section: Cloud Security & Infrastructure
-- Source: AWS News Blog
-- URL: https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/
-- Published: 2026-12-01T03:30:48+00:00
-- Summary: AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.
-
-### 8. Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html
-- Published: 2026-12-01T02:29:47+00:00
-- Summary: A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday.
-
-The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no
-
-### 9. New Google Authenticator update locks iOS 27 users out of accounts
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/
-- Published: 2026-11-30T23:16:29+00:00
-- Summary: A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]
-
-### 10. Anthropic says its AI hasn’t broken current encryption standards
-- Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world
-- Published: 2026-11-30T23:06:28+00:00
-- Summary: Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: "Cryptography Incident Review Group," followed by a link to a bare-bones website. The site listed "a group of cryptographers" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including [&#8230;]
-
-### 11. State of Open Source on Hugging Face: Fall 2026
-- Section: AI — Labs & Model Launches
-- Source: Hugging Face Blog
-- URL: https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
-- Published: 2026-11-30T22:15:02+00:00
-
-### 12. Android Fraud Toolkit Puts 182 Banks in Crosshairs
-- Section: Cybersecurity — Primary
-- Source: Dark Reading
-- URL: https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs
-- Published: 2026-11-30T22:09:52+00:00
-- Summary: Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.
-
-### 13. The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting
+### 3. From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia
 - Section: Cybersecurity — Research & Threat Intel
-- Source: Unit 42 (Palo Alto)
-- URL: https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/
-- Published: 2026-11-30T22:00:04+00:00
-- Summary: We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS).
-The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42.
+- Source: Securelist (Kaspersky GReAT)
+- URL: https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/
+- Published: 2026-12-03T07:00:00+00:00
+- Summary: How the PhantomNet, EAGERBEE, and ShadowRelay modular backdoors are connected to each other and to the HelloNet campaign. We break down the architecture of new plugins, previously undocumented loaders, and attack chains in Russia.
 
-### 14. Google to stop blocking search history for users who opt not to share it for AI training
+### 4. Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication
 - Section: Cybersecurity — Primary
-- Source: The Record (Recorded Future)
-- URL: https://therecord.media/google-allows-search-history-users-opt-out-ai-training
-- Published: 2026-11-30T21:30:00+00:00
-- Summary: Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a new, user-friendly policy.
+- Source: The Hacker News
+- URL: https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html
+- Published: 2026-12-03T06:44:42+00:00
+- Summary: JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.
 
-### 15. Turnitin confirms student data exposed in education platform breach
+The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.
+
+"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server
+
+### 5. Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems
 - Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/
-- Published: 2026-11-30T21:26:26+00:00
-- Summary: Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]
+- Source: The Hacker News
+- URL: https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html
+- Published: 2026-12-03T05:44:47+00:00
+- Summary: A pro-Iranian group has been linked to a "sustained campaign" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K.
 
-### 16. OpenAI echoes Anthropic’s call to pace AI, minus the details
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/
-- Published: 2026-11-30T21:17:40+00:00
-- Summary: A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.
+The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as TGR-STA-1128, which is also known as Bauxite, Cyber Av3ngers, GreenJuliett, Hydro
 
-### 17. Ghana warns of cyberattacks on financial system amid banking disruptions
-- Section: Cybersecurity — Primary
-- Source: The Record (Recorded Future)
-- URL: https://therecord.media/ghana-cyberattack-financial-system
-- Published: 2026-11-30T21:15:00+00:00
-- Summary: Ghana’s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country’s central bank warned.
-
-### 18. The CISO's Evolving Role: From Risk to Resilience
-- Section: Cybersecurity — Primary
-- Source: Dark Reading
-- URL: https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience
-- Published: 2026-11-30T20:48:18+00:00
-- Summary: In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.
-
-### 19. The College Board says SAT test taker data was breached with help from AI
-- Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach
-- Published: 2026-11-30T20:32:52+00:00
-- Summary: The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used "sophisticated AI tools" to access systems used to [&#8230;]
-
-### 20. German drugstore dm discloses Bazaarvoice customer data breach
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/
-- Published: 2026-11-30T20:18:59+00:00
-- Summary: German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]
-
-### 21. OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/
-- Published: 2026-11-30T20:09:28+00:00
-- Summary: OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.
-
-### 22. Week Progress
+### 6. Quoting Matthew Prince
 - Section: AI — News & Analysis
 - Source: Simon Willison
-- URL: https://simonwillison.net/2026/Nov/30/week-progress/
-- Published: 2026-11-30T19:57:27+00:00
-- Summary: Tool: Week Progress
-        Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.
+- URL: https://simonwillison.net/2026/Dec/3/matthew-prince/
+- Published: 2026-12-03T05:06:41+00:00
+- Summary: Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.
+&mdash; Matthew Prince, Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography
 
-    
-    
-        Tags: anthropic, tools
+    Tags: apple, anthropic, encryption, openai, oracle, microsoft, security, google, ai-security-research, amazon, cloudflare
 
-### 23. 'React2Keys' Campaign Plunders Org Credentials via React2Shell
+### 7. VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs
+- Section: AI — Labs & Model Launches
+- Source: Hugging Face Blog
+- URL: https://huggingface.co/blog/qvac/visionpsy2-blog
+- Published: 2026-12-03T05:01:31+00:00
+
+### 8. Accelerating the adoption of post-quantum cryptography
+- Section: Cloud Security & Infrastructure
+- Source: AWS Security Blog
+- URL: https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/
+- Published: 2026-12-03T03:45:45+00:00
+- Summary: AWS joined with other leading technology companies to voice support for new guidance from the National Security Agency (NSA) urging companies to adopt post-quantum cryptography (PQC). AWS has been preparing for this transition for more than a decade, and we were among the first companies to develop post-quantum cryptography that was validated by the National […]
+
+### 9. OpenAI reverses Cursor cutoff after new deal with SpaceX
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/
+- Published: 2026-12-03T02:10:36+00:00
+- Summary: Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.
+
+### 10. Datasette Charts: Datasette Advent Day 2
+- Section: AI — News & Analysis
+- Source: Simon Willison
+- URL: https://simonwillison.net/2026/Dec/2/datasette-charts/
+- Published: 2026-12-02T23:59:03+00:00
+- Summary: Datasette Charts: Datasette Advent Day 2
+Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.
+I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.
+ 
+
+
+    Tags: visualization, youtube, datasette, datasette-charts
+
+### 11. Perspectives on the Cryptographic Threat Horizon
+- Section: Cybersecurity — Research & Threat Intel
+- Source: Unit 42 (Palo Alto)
+- URL: https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/
+- Published: 2026-12-02T23:00:38+00:00
+- Summary: Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential.
+The post Perspectives on the Cryptographic Threat Horizon appeared first on Unit 42.
+
+### 12. Osaic Wealth data breach impacts personal info of 3.3 million people
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/
+- Published: 2026-12-02T22:32:39+00:00
+- Summary: Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]
+
+### 13. Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats
 - Section: Cybersecurity — Primary
 - Source: Dark Reading
-- URL: https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell
-- Published: 2026-11-30T19:36:32+00:00
-- Summary: An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.
+- URL: https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats
+- Published: 2026-12-02T21:57:23+00:00
+- Summary: Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.
 
-### 24. 2026 Holiday Threat Assessment: Physical Security, Civil Unrest, and Cyber Risks
+### 14. Flock announces major staff reduction amid ongoing backlash
+- Section: Cybersecurity — Primary
+- Source: The Record (Recorded Future)
+- URL: https://therecord.media/flock-safety-cameras-layoffs
+- Published: 2026-12-02T21:30:00+00:00
+- Summary: Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.
+
+### 15. Autonomous AI attack targeted Perplexity to steal cloud credentials
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/
+- Published: 2026-12-02T21:06:22+00:00
+- Summary: Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]
+
+### 16. New TZRat Android malware silently livestreams victims’ screens
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/
+- Published: 2026-12-02T20:57:23+00:00
+- Summary: A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]
+
+### 17. Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP
+- Section: Cybersecurity — Primary
+- Source: Dark Reading
+- URL: https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp
+- Published: 2026-12-02T20:53:15+00:00
+- Summary: AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.
+
+### 18. Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/
+- Published: 2026-12-02T20:46:53+00:00
+- Summary: The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.
+
+### 19. datasette 1.0a47
+- Section: AI — News & Analysis
+- Source: Simon Willison
+- URL: https://simonwillison.net/2026/Dec/2/datasette/
+- Published: 2026-12-02T20:09:05+00:00
+- Summary: Release: datasette 1.0a47
+        Several neat new features in today's Datasette alpha:
+
+Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046.
+You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end.
+On desktop, table columns can be dragged relative to each other, rather than having to use a separate ordering modal.
+This new column ordering is reflected in the URL, but is also be save
+
+### 20. The demand for frontier intelligence
+- Section: AI — Labs & Model Launches
+- Source: OpenAI Blog
+- URL: https://openai.com/index/the-demand-for-frontier-intelligence
+- Published: 2026-12-02T20:00:00+00:00
+- Summary: OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.
+
+### 21. How Leave a Nest’s CIO caught an outdated slide with his dot
+- Section: AI — Labs & Model Launches
+- Source: OpenAI Blog
+- URL: https://openai.com/business/customer-stories/leave-a-nest
+- Published: 2026-12-02T20:00:00+00:00
+- Summary: The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.
+
+### 22. AI pentest tool used to breach ISP’s Linux servers, steal customer data
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/
+- Published: 2026-12-02T19:30:57+00:00
+- Summary: Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]
+
+### 23. Perplexity caught an autonomous AI hacker trying to steal tokens
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/
+- Published: 2026-12-02T19:29:16+00:00
+- Summary: The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.
+
+### 24. Foxconn confirms security breach after hackers demand $15 million
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/
+- Published: 2026-12-02T19:28:48+00:00
+- Summary: Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]
+
+### 25. The Cyber Threat Landscape: 2026 Year-End Analysis
 - Section: Cybersecurity — Research & Threat Intel
 - Source: Flashpoint
-- URL: https://flashpoint.io/blog/2026-holiday-threat-assessment/
-- Published: 2026-11-30T19:31:47+00:00
-- Summary: In this post we cover the threats facing businesses, public gatherings, religious institutions, and consumers throughout the 2026 holiday season.
-The post 2026 Holiday Threat Assessment: Physical Security, Civil Unrest, and Cyber Risks appeared first on Flashpoint.
+- URL: https://flashpoint.io/blog/the-cyber-threat-landscape-2026-year-end-analysis/
+- Published: 2026-12-02T19:26:39+00:00
+- Summary: Flashpoint examines the cyber threat trends that defined 2026, from rising ransomware activity and supply chain compromises to the evolution of infostealers, cybercrime services, and AI-driven exploitation.
+The post The Cyber Threat Landscape: 2026 Year-End Analysis appeared first on Flashpoint.
 
-### 25. The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights
+### 26. NSO Group had ‘full access’ to data collected through spyware, Polish PM says
 - Section: Cybersecurity — Primary
-- Source: Dark Reading
-- URL: https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026
-- Published: 2026-11-30T19:15:23+00:00
-- Summary: Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.
+- Source: The Record (Recorded Future)
+- URL: https://therecord.media/spyware-pegasus-poland-israel
+- Published: 2026-12-02T19:15:00+00:00
+- Summary: Polish Prime Minister Donald Tusk said the Israel-based manufacturer of powerful zero-click spyware had “full access” to private data former Polish government officials collected from political opponents, including Tusk’s wife, daughter and lawyer.
 
-### 26. OpenAI countersues Apple for allegedly stealing trade secrets
+### 27. Google says its new Gemini 4 voice model is faster — and can speak before you do
 - Section: AI — News & Analysis
 - Source: The Verge AI
-- URL: https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit
-- Published: 2026-11-30T19:14:07+00:00
-- Summary: Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with "threats and coercion," and using unfair [&#8230;]
+- URL: https://www.theverge.com/tech/1048977/google-gemini-4-live-launch
+- Published: 2026-12-02T19:01:43+00:00
+- Summary: Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a "proactive video" option to developers, which allows the AI chatbot to analyze a live camera feed or screen [&#8230;]
 
-### 27. pCloud Says Hackers Accessed Encrypted Password Manager Data
+### 28. Agents in the SOC: Data You Own, Verdicts You Can Inspect, Limits You Set
+- Section: Cybersecurity — Research & Threat Intel
+- Source: SentinelOne Labs
+- URL: https://www.sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set/
+- Published: 2026-12-02T18:42:14+00:00
+- Summary: Discover three questions SecOps teams must ask before trusting an autonomous SOC platform: data visibility, verdict justification, and response limits.
+
+### 29. Accenture, Foxconn confirm breaches after ransomware groups claim attacks
 - Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/
-- Published: 2026-11-30T18:55:41+00:00
-- Summary: pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it.
-The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek.
-
-### 28. ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/
-- Published: 2026-11-30T18:38:45+00:00
-- Summary: The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server.
-The post &#8216;4HTTP2SHELL&#8217; Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek.
-
-### 29. SAT Administrator College Board Breached in AI-Assisted Attack
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/
-- Published: 2026-11-30T18:27:07+00:00
-- Summary: The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases.
-The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek.
-
-### 30. New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html
-- Published: 2026-11-30T17:53:41+00:00
-- Summary: Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior.
-
-The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model.
-
-The Web3 security services provider
+- Source: The Record (Recorded Future)
+- URL: https://therecord.media/accenture-foxconn-ransomware-cyber
+- Published: 2026-12-02T18:30:00+00:00
+- Summary: The technology companies Foxconn and Accenture each confirmed separate cybersecurity breaches following claims made by two ransomware gangs about stolen data.
