@@ -1,537 +1,472 @@
-# Raw feed pull — 2026-12-09 02:15 UTC
+# Raw feed pull — 2026-12-09 21:53 UTC
 
 - Window: last 14h
 - Feeds: 26 (26 ok, 0 empty, 0 error)
-- Items kept after dedup: 67 (seen-skipped: 0, near-dup-skipped: 0)
+- Items kept after dedup: 59 (seen-skipped: 0, near-dup-skipped: 0)
 
 ## Feed health
 
-- [OK] The Hacker News (3 items)
-- [OK] BleepingComputer (11 items)
-- [OK] Krebs on Security (1 items)
-- [OK] Dark Reading (5 items)
+- [OK] The Hacker News (7 items)
+- [OK] BleepingComputer (10 items)
+- [OK] Krebs on Security (0 items)
+- [OK] Dark Reading (3 items)
 - [OK] The Record (Recorded Future) (5 items)
-- [OK] SecurityWeek (5 items)
+- [OK] SecurityWeek (8 items)
 - [OK] SentinelOne Labs (0 items)
-- [OK] Cisco Talos (1 items)
-- [OK] Unit 42 (Palo Alto) (0 items)
-- [OK] Flashpoint (2 items)
-- [OK] PortSwigger Research (1 items)
+- [OK] Cisco Talos (0 items)
+- [OK] Unit 42 (Palo Alto) (1 items)
+- [OK] Flashpoint (1 items)
+- [OK] PortSwigger Research (0 items)
 - [OK] Trail of Bits (0 items)
 - [OK] Google Project Zero (0 items)
 - [OK] Securelist (Kaspersky GReAT) (0 items)
-- [OK] OpenAI Blog (1 items)
-- [OK] Google DeepMind (1 items)
-- [OK] Google AI Blog (2 items)
-- [OK] Hugging Face Blog (1 items)
-- [OK] TechCrunch AI (15 items)
-- [OK] Simon Willison (3 items)
+- [OK] OpenAI Blog (3 items)
+- [OK] Google DeepMind (0 items)
+- [OK] Google AI Blog (1 items)
+- [OK] Hugging Face Blog (2 items)
+- [OK] TechCrunch AI (13 items)
+- [OK] Simon Willison (0 items)
 - [OK] Lilian Weng (OpenAI) (0 items)
-- [OK] The Verge AI (7 items)
-- [OK] AWS Security Blog (2 items)
+- [OK] The Verge AI (4 items)
+- [OK] AWS Security Blog (0 items)
 - [OK] AWS News Blog (0 items)
 - [OK] Google Cloud Security (1 items)
 - [OK] CISA Alerts (0 items)
 
 ## Items
 
-### 1. Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
-- Section: Cybersecurity — Primary
-- Source: Krebs on Security
-- URL: https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
-- Published: 2026-12-09T00:42:14+00:00
-- Summary: Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.
-
-### 2. The Datasette JSON API (Datasette Advent Day 8)
-- Section: AI — News & Analysis
-- Source: Simon Willison
-- URL: https://simonwillison.net/2026/Dec/8/the-datasette-json-api/
-- Published: 2026-12-08T23:58:28+00:00
-- Summary: The Datasette JSON API (Datasette Advent Day 8)
-A video introduction to the Datasette 1.0 alpha JSON API, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions.
- 
-
-
-    Tags: json, youtube, datasette
-
-### 3. Elon Musk’s Tesla-SpaceX mega-merger was never going to add up
+### 1. Nvidia has reduced CEO Jensen Huang’s salary to $1
 - Section: AI — News & Analysis
 - Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/
-- Published: 2026-12-08T23:54:44+00:00
-- Summary: A whole list of reasons killed the merger. Even so, these companies will continue to get closer.
+- URL: https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/
+- Published: 2026-12-09T21:48:56+00:00
+- Summary: n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.
 
-### 4. Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/
-- Published: 2026-12-08T23:06:51+00:00
-- Summary: Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.
-
-### 5. Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/
-- Published: 2026-12-08T22:56:57+00:00
-- Summary: Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]
-
-### 6. Earshot: speech to text that stays on your device
-- Section: AI — News & Analysis
-- Source: Simon Willison
-- URL: https://simonwillison.net/2026/Dec/8/earshot/
-- Published: 2026-12-08T22:38:00+00:00
-- Summary: Earshot: speech to text that stays on your device
-I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...
-... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's the Hugging Face Spaces demo, which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone!
-
-    Via
-
-### 7. Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes
-- Section: Cybersecurity — Primary
-- Source: Dark Reading
-- URL: https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes
-- Published: 2026-12-08T22:35:06+00:00
-- Summary: December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed &quot;NemesIIS.&quot;
-
-### 8. AI-assisted hackers stole auth secrets in Apereo CAS attacks
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/
-- Published: 2026-12-08T22:26:09+00:00
-- Summary: A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]
-
-### 9. AGCO cyberattack disrupts manufacturing, delays customer orders
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/
-- Published: 2026-12-08T21:55:55+00:00
-- Summary: AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]
-
-### 10. Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities
-- Section: Cybersecurity — Research & Threat Intel
-- Source: Cisco Talos
-- URL: https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/
-- Published: 2026-12-08T21:47:53+00:00
-- Summary: Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as "critical."
-Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.
-
-### 11. Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem
-- Section: Cybersecurity — Primary
-- Source: Dark Reading
-- URL: https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem
-- Published: 2026-12-08T21:38:32+00:00
-- Summary: Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.
-
-### 12. AWS Organizations adds one-time passcode verification for accepting organization invitations
-- Section: Cloud Security & Infrastructure
-- Source: AWS Security Blog
-- URL: https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/
-- Published: 2026-12-08T21:36:32+00:00
-- Summary: Amazon Web Services (AWS) now supports one-time passcode (OTP) verification for accepting invitations in AWS Organizations. This helps protect your accounts from unauthorized transfers between organizations. When an invitation requires an OTP, Organizations sends it to the invited account’s primary email address, and nobody can accept the invitation until the OTP is entered. For these […]
-
-### 13. Anthropic blocks Claude from cybersecurity research that could crack encryption
-- Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
-- Published: 2026-12-08T21:31:00+00:00
-- Summary: Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]
-
-### 14. UK unveils rules to ban children under 16 from social media starting in May
+### 2. 1988 VHS rental privacy law can apply to online video consumers, high court rules
 - Section: Cybersecurity — Primary
 - Source: The Record (Recorded Future)
-- URL: https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media
-- Published: 2026-12-08T21:30:00+00:00
-- Summary: The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.
+- URL: https://therecord.media/supreme-court-1988-vppa-online-video-ruling
+- Published: 2026-12-09T21:32:00+00:00
+- Summary: The 1988 Video Privacy Protection Act still has legs, the Supreme Court ruled in a decision that could carry significant implications for targeted advertising and data brokers.
 
-### 15. Massive GitHub Infostealer Campaign Faked Legitimacy for Months
+### 3. World Mechanics launches with $30 million to peer inside the AI that powers robots
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/
+- Published: 2026-12-09T21:17:22+00:00
+- Summary: A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.
+
+### 4. Fortra Confirms Cobalt Strike Disruption Was a Cyberattack
 - Section: Cybersecurity — Primary
 - Source: Dark Reading
-- URL: https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months
-- Published: 2026-12-08T21:19:05+00:00
-- Summary: A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.
+- URL: https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack
+- Published: 2026-12-09T21:14:07+00:00
+- Summary: The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.
 
-### 16. ExtendThemes supply chain attack creates rogue WordPress admins
+### 5. Bare metal host Latitude.sh breach led to customer server hacks
 - Section: Cybersecurity — Primary
 - Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/
-- Published: 2026-12-08T20:55:48+00:00
-- Summary: A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]
+- URL: https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/
+- Published: 2026-12-09T20:57:15+00:00
+- Summary: Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]
 
-### 17. Concept raises $18M to teach AI agents how to be good coworkers
+### 6. Senator Hawley introduces a data center moratorium bill, the first from a Republican
 - Section: AI — News & Analysis
 - Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/
-- Published: 2026-12-08T20:32:13+00:00
-- Summary: “When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”
+- URL: https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/
+- Published: 2026-12-09T20:53:13+00:00
+- Summary: Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.
 
-### 18. Interesting fact: Nvidia took Enron’s place on the S&P 500
+### 7. ClickFix attacks install OpenCode AI agent to steal victim’s data
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/
+- Published: 2026-12-09T20:11:08+00:00
+- Summary: A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]
+
+### 8. AI’s Jevons paradox may be losing steam
 - Section: AI — News & Analysis
 - Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/
-- Published: 2026-12-08T20:08:46+00:00
-- Summary: For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.
+- URL: https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/
+- Published: 2026-12-09T20:04:30+00:00
+- Summary: New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.
 
-### 19. SPECTER3: Embeddings for scientific search and patent retrieval
+### 9. Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record
+- Section: Cybersecurity — Primary
+- Source: The Record (Recorded Future)
+- URL: https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record
+- Published: 2026-12-09T19:51:56+00:00
+- Summary: A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.
+
+### 10. What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)
 - Section: AI — Labs & Model Launches
 - Source: Hugging Face Blog
-- URL: https://huggingface.co/blog/allenai/specter3
-- Published: 2026-12-08T20:06:21+00:00
+- URL: https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
+- Published: 2026-12-09T19:14:53+00:00
 
-### 20. Microsoft releases Windows 10 KB5134642 extended security update
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/
-- Published: 2026-12-08T19:55:16+00:00
-- Summary: Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]
-
-### 21. Anthropic bans use of Claude to research vulnerabilities in widely used encryption
+### 11. Claude’s new explore page will let you find artifacts created by your colleagues
 - Section: AI — News & Analysis
 - Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
-- Published: 2026-12-08T19:45:07+00:00
-- Summary: Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.
+- URL: https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/
+- Published: 2026-12-09T19:00:00+00:00
+- Summary: Anthropic is also releasing a curated page of public artifacts.
 
-### 22. DOJ links Megaspeed to alleged Nvidia chip smuggling
+### 12. Matthew Prince’s security warning has turned X into crypto vs. Cloudflare
 - Section: AI — News & Analysis
 - Source: The Verge AI
-- URL: https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj
-- Published: 2026-12-08T19:40:46+00:00
-- Summary: The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan "Wally" Liaw, [&#8230;]
+- URL: https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare
+- Published: 2026-12-09T18:20:18+00:00
+- Summary: Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed [&#8230;]
 
-### 23. Texas Workforce Commission down for days amid account hijack reports
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/
-- Published: 2026-12-08T19:34:56+00:00
-- Summary: The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing "emergency maintenance." The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]
-
-### 24. Weekly Vulnerability Prioritization Report
-- Section: Cybersecurity — Research & Threat Intel
-- Source: Flashpoint
-- URL: https://flashpoint.io/blog/weekly-vulnerability-prioritization-report/
-- Published: 2026-12-08T19:26:40+00:00
-- Summary: In this week's report, covering November 27–December 3, 2026, Flashpoint analysts examine an exploited Acronis zero-day, newly exploited vulnerabilities affecting Drupal and GeoServer, and threat actor interest in Joomla vulnerabilities.
-The post Weekly Vulnerability Prioritization Report appeared first on Flashpoint.
-
-### 25. Major cyber info-sharing law would get a brief reprieve under House spending bill
-- Section: Cybersecurity — Primary
-- Source: The Record (Recorded Future)
-- URL: https://therecord.media/cisa-2015-info-sharing-renewal-house-cr
-- Published: 2026-12-08T19:23:00+00:00
-- Summary: CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill.
-
-### 26. Quoting Anthropic
-- Section: AI — News & Analysis
-- Source: Simon Willison
-- URL: https://simonwillison.net/2026/Dec/8/anthropic/
-- Published: 2026-12-08T19:17:25+00:00
-- Summary: Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.
-&mdash; Anthropic, Updates to our Usage Policy and cyber safeguards for cryptanalysis
-
-    Tags: anthropic, claude, ai, llms, ai-ethics, generative-ai, ai-security-research, cryptography
-
-### 27. Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/
-- Published: 2026-12-08T19:03:53+00:00
-- Summary: Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]
-
-### 28. Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/
-- Published: 2026-12-08T18:58:50+00:00
-- Summary: Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed.
-The post Microsoft&#8217;s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek.
-
-### 29. New macOS malware hides remote access behind virtual display
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/
-- Published: 2026-12-08T18:55:03+00:00
-- Summary: A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]
-
-### 30. Windows 11 KB5135566 & KB5131087 cumulative updates released
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/
-- Published: 2026-12-08T18:41:02+00:00
-- Summary: Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]
-
-### 31. Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond
-- Section: Cybersecurity — Primary
-- Source: Dark Reading
-- URL: https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast
-- Published: 2026-12-08T18:37:33+00:00
-- Summary: Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.
-
-### 32. Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it
-- Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety
-- Published: 2026-12-08T18:21:20+00:00
-- Summary: Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: "Humanity has lost control, collectively, over the AI we have created." The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [&#8230;]
-
-### 33. Australian postal service hack impacts 5 million, exposes employee salary and investment data
-- Section: Cybersecurity — Primary
-- Source: The Record (Recorded Future)
-- URL: https://therecord.media/australia-post-hacked-employee-customer-data-breached
-- Published: 2026-12-08T18:08:00+00:00
-- Summary: Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.
-
-### 34. Quiver debuts a newsreader that uses AI to organize articles by topic
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/
-- Published: 2026-12-08T18:04:02+00:00
-- Summary: Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.
-
-### 35. Scaling a coordinated response to critical vulnerabilities
+### 13. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
 - Section: AI — Labs & Model Launches
 - Source: OpenAI Blog
-- URL: https://openai.com/index/vulnerability-response-with-ai
-- Published: 2026-12-08T18:00:00+00:00
-- Summary: Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
+- URL: https://openai.com/index/violence-interventions-in-chatgpt
+- Published: 2026-12-09T18:00:00+00:00
+- Summary: Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
 
-### 36. Canva launches Cora, a new AI assistant, after layoffs and slowing growth
+### 14. As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger
 - Section: AI — News & Analysis
 - Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/
-- Published: 2026-12-08T18:00:00+00:00
-- Summary: Canva is hoping to attract more users with its Cora assistant after growth slowdown
+- URL: https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/
+- Published: 2026-12-09T17:50:19+00:00
+- Summary: The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.
 
-### 37. Canva’s new AI agent can design across its entire platform
-- Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch
-- Published: 2026-12-08T18:00:00+00:00
-- Summary: Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [&#8230;]
-
-### 38. 2026 ISO and CSA STAR certificates now available with two additional services
-- Section: Cloud Security & Infrastructure
-- Source: AWS Security Blog
-- URL: https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/
-- Published: 2026-12-08T17:14:13+00:00
-- Summary: Amazon Web Services (AWS) successfully completed an onboarding audit with no findings for ISO 9001:2015, 27001:2022, 27017:2015, 27018:2019, 27701:2019, 20000-1:2018, and 22301:2019, and Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0. EY Certify Point auditors conducted the audit and reissued the certificates on August 24, 2026. The objective of the audit was to […]
-
-### 39. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed
+### 15. ChatGPT is once again Apple’s most downloaded free iPhone app in the US
 - Section: AI — News & Analysis
 - Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/
-- Published: 2026-12-08T17:00:38+00:00
-- Summary: The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.
+- URL: https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/
+- Published: 2026-12-09T17:47:47+00:00
+- Summary: ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.
 
-### 40. Create and edit images in Search with Nano Banana 3, our best image model yet.
-- Section: AI — Labs & Model Launches
-- Source: Google AI Blog
-- URL: https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
-- Published: 2026-12-08T17:00:00+00:00
-- Summary: Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.
+### 16. How Agentic AI Is Changing the Healthcare Cyberthreat Landscape
+- Section: Cybersecurity — Research & Threat Intel
+- Source: Unit 42 (Palo Alto)
+- URL: https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/
+- Published: 2026-12-09T17:40:58+00:00
+- Summary: Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window.
+The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42.
 
-### 41. See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.
-- Section: AI — Labs & Model Launches
-- Source: Google AI Blog
-- URL: https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
-- Published: 2026-12-08T17:00:00+00:00
-- Summary: Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.
-
-### 42. Google’s Nano Banana 3 adds layers to take on pro image editing
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/
-- Published: 2026-12-08T17:00:00+00:00
-- Summary: The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.
-
-### 43. Google’s Nano Banana 3 AI image generator can match your custom style
-- Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator
-- Published: 2026-12-08T17:00:00+00:00
-- Summary: Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a "custom style" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [&#8230;]
-
-### 44. Nestlé investigates cyberattack claimed by two hacking groups
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/
-- Published: 2026-12-08T16:41:24+00:00
-- Summary: Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]
-
-### 45. 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html
-- Published: 2026-12-08T16:41:03+00:00
-- Summary: Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.
-
-The campaign "tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a
-
-### 46. Insider Threats in 2026: Recruitment Trends, Targeted Industries, and 2027 Outlook
+### 17. Financial Sector Threat Landscape: Ransomware Attacks Rise 51% in 2026
 - Section: Cybersecurity — Research & Threat Intel
 - Source: Flashpoint
-- URL: https://flashpoint.io/blog/insider-threats-in-2026-recruitment-trends-targeted-industries-and-2027-outlook/
-- Published: 2026-12-08T16:33:24+00:00
-- Summary: Flashpoint observed more than 108,000 posts involving insider threat activity in 2026, with telecommunications, retail, and financial services among the most frequently targeted industries. In this post, we examine the year's insider recruitment and advertising trends, key warning signs, and how the insider threat landscape is expected to evolve in 2027.
-The post Insider Threats in 2026: Recruitment Trends, Targeted Industries, and 2027 Outlook appeared first on Flashpoint.
+- URL: https://flashpoint.io/blog/financial-sector-threat-landscape-ransomware-attacks-rise-51-in-2026/
+- Published: 2026-12-09T17:35:00+00:00
+- Summary: Flashpoint examines the threats that shaped the financial sector in 2026, from ransomware and AI-enabled fraud to third-party compromise and mobile banking malware, and forecasts what financial institutions can expect in 2027.
+The post Financial Sector Threat Landscape: Ransomware Attacks Rise 51% in 2026 appeared first on Flashpoint.
 
-### 47. Kora Security Emerges From Stealth Mode With $20 Million in Funding
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/
-- Published: 2026-12-08T16:29:40+00:00
-- Summary: The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure.
-The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek.
-
-### 48. Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/
-- Published: 2026-12-08T16:00:00+00:00
-- Summary: As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security.
-The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp; Agricultural Cybersecurity appeared first on SecurityWeek.
-
-### 49. Cloud CISO Perspectives: The CISO’s role in focusing on preparedness, not panic
-- Section: Cloud Security & Infrastructure
-- Source: Google Cloud Security
-- URL: https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic/
-- Published: 2026-12-08T16:00:00+00:00
-- Summary: Welcome to the first Cloud CISO Perspectives for December 2026. Today, Jeanette Manfra shares her guidance for CISOs who want to engineer systemic resilience for their organizations.
-As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog. If you’re reading this on the website and you’d like to receive the email version, you can subscribe here.
-
-    aside_block
-    &lt;ListValue: [StructValue([(&#x27;title&#x27;, &#x27;Get vital board insights with Google Cloud&#x27;), (&#x27;body&#x27;, &lt;wagtail.rich_text.RichText object at 0x7f2b5ce19410&gt
-
-### 50. Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/
-- Published: 2026-12-08T16:00:00+00:00
-- Summary: Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them
-
-### 51. Nori launches an AI agent to help families manage their everyday lives
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/
-- Published: 2026-12-08T16:00:00+00:00
-- Summary: SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.
-
-### 52. Nothing’s Ear Note is a meeting recorder in a nice pair of headphones
+### 18. The transition to post-quantum cryptography is urgent but confusing
 - Section: AI — News & Analysis
 - Source: The Verge AI
-- URL: https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones
-- Published: 2026-12-08T16:00:00+00:00
-- Summary: The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest [&#8230;]
+- URL: https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing
+- Published: 2026-12-09T17:34:17+00:00
+- Summary: The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to "immediately accelerate the transition to post-quantum cryptography" and the world's tech giants sounding the alarm about secretive AI findings that underscore "weaknesses in some [&#8230;]
 
-### 53. Nvidia keeps finding out about chip diversion from journalists
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/
-- Published: 2026-12-08T15:47:40+00:00
-- Summary: Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025
-
-### 54. Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack
+### 19. International Bank of Commerce says hackers stole customer data before extortion threat
 - Section: Cybersecurity — Primary
 - Source: The Record (Recorded Future)
-- URL: https://therecord.media/agco-agriculture-company-ptx-hacked
-- Published: 2026-12-08T15:45:00+00:00
-- Summary: Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.
+- URL: https://therecord.media/texas-bank-cyberattack-ransomware
+- Published: 2026-12-09T17:30:00+00:00
+- Summary: The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.
 
-### 55. Roblox brings its AI game-creation tool Build to the US
+### 20. Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign
+- Section: Cybersecurity — Primary
+- Source: The Hacker News
+- URL: https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html
+- Published: 2026-12-09T17:28:54+00:00
+- Summary: Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus.
+
+The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.
+
+### 21. Agents That Wake Up: How CUGA Listens, Acts and Reports Back
+- Section: AI — Labs & Model Launches
+- Source: Hugging Face Blog
+- URL: https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up
+- Published: 2026-12-09T17:04:49+00:00
+
+### 22. We’re co-designing an AI research assistant for policymakers.
+- Section: AI — Labs & Model Launches
+- Source: Google AI Blog
+- URL: https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/
+- Published: 2026-12-09T17:00:00+00:00
+- Summary: Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.
+
+### 23. Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses
 - Section: AI — News & Analysis
 - Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/
-- Published: 2026-12-08T15:41:08+00:00
-- Summary: Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.
+- URL: https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/
+- Published: 2026-12-09T17:00:00+00:00
+- Summary: Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.
 
-### 56. Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps
+### 24. 'Dolos' AI Attack Hides Malicious Instructions Inside Images
 - Section: Cybersecurity — Primary
 - Source: Dark Reading
-- URL: https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps
-- Published: 2026-12-08T15:35:21+00:00
-- Summary: The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.
+- URL: https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images
+- Published: 2026-12-09T16:58:35+00:00
+- Summary: The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.
 
-### 57. California lawmakers push aggressive new AI safety legislation
-- Section: Cybersecurity — Primary
-- Source: The Record (Recorded Future)
-- URL: https://therecord.media/california-lawmakers-push-ai-safety-legislation
-- Published: 2026-12-08T15:08:00+00:00
-- Summary: The bill, released at the start of the state’s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain independent third-parties to assess them.
-
-### 58. SAP Patches Critical Flaws on December 2026 Patch Day
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/
-- Published: 2026-12-08T15:02:56+00:00
-- Summary: The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities.
-The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek.
-
-### 59. The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work
+### 25. Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot
 - Section: AI — News & Analysis
 - Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/
-- Published: 2026-12-08T15:01:22+00:00
-- Summary: The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.
+- URL: https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/
+- Published: 2026-12-09T16:30:00+00:00
+- Summary: Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.
 
-### 60. When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks
+### 26. How Mazda and OpenAI are rethinking automotive design with Astra
+- Section: AI — Labs & Model Launches
+- Source: OpenAI Blog
+- URL: https://openai.com/index/mazda-openai-automotive-design-astra
+- Published: 2026-12-09T16:00:00+00:00
+- Summary: Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
+
+### 27. Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE
 - Section: Cybersecurity — Primary
 - Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/
-- Published: 2026-12-08T15:01:11+00:00
-- Summary: Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]
+- URL: https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/
+- Published: 2026-12-09T15:52:58+00:00
+- Summary: A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]
 
-### 61. Racing past HTTPS-First
-- Section: Cybersecurity — Research & Threat Intel
-- Source: PortSwigger Research
-- URL: https://portswigger.net/research/racing-past-https-first
-- Published: 2026-12-08T14:28:00+00:00
-- Summary: Solving "CORS vulnerability with trusted insecure protocols" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a plain-HTTP top-level navigation, and wh
+### 28. Linux Bug Enables Sandbox Escape in Claude Cowork
+- Section: Cybersecurity — Primary
+- Source: Dark Reading
+- URL: https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork
+- Published: 2026-12-09T15:41:45+00:00
+- Summary: Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.
 
-### 62. Nano Banana 3 brings precise creative control to your images
-- Section: AI — Labs & Model Launches
-- Source: Google DeepMind
-- URL: https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/
-- Published: 2026-12-08T14:20:38+00:00
-
-### 63. Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M
+### 29. AgentPhone raises $4.5M to give AI agents their own phone numbers
 - Section: AI — News & Analysis
 - Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/
-- Published: 2026-12-08T14:00:00+00:00
-- Summary: Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.
+- URL: https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/
+- Published: 2026-12-09T15:25:26+00:00
+- Summary: The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.
 
-### 64. The Verge’s 2026 in review
+### 30. What Social Engineering Attacks in 2026 Taught Us About Identity Security
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/
+- Published: 2026-12-09T15:01:11+00:00
+- Summary: Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]
+
+### 31. 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian
+- Section: Cybersecurity — Primary
+- Source: The Hacker News
+- URL: https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html
+- Published: 2026-12-09T14:54:01+00:00
+- Summary: A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.
+
+glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through
+
+### 32. Scaling the Gemini agent for every business
+- Section: Cloud Security & Infrastructure
+- Source: Google Cloud Security
+- URL: https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/
+- Published: 2026-12-09T14:30:00+00:00
+- Summary: Two months ago at Gemini at Work, we introduced the Gemini agent as a single, universal agent for work. You give it objectives, not step-by-step instructions. From one prompt window, it draws on your business context, memory, and reusable skills to complete multi-step work across research, analysis, code, and media. 
+Starting today, we are rolling out global access to the Gemini agent for organizations of every size, from small businesses to global enterprises, along with expanded capabilities. It's optimized for Gemini 4 Neon and available directly in Google Workspace, with specialized cowork
+
+### 33. Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/
+- Published: 2026-12-09T14:30:00+00:00
+- Summary: Google has launched its own breed of cute little AI helpers.
+
+### 34. Google is rolling out its Gemini AI agent for work
 - Section: AI — News & Analysis
 - Source: The Verge AI
-- URL: https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables
-- Published: 2026-12-08T13:35:49+00:00
-- Summary: 2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM [&#8230;]
+- URL: https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis
+- Published: 2026-12-09T14:30:00+00:00
+- Summary: Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized "Minis" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning [&#8230;]
 
-### 65. Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack
+### 35. New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs
 - Section: Cybersecurity — Primary
 - Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html
-- Published: 2026-12-08T13:31:48+00:00
-- Summary: Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven "cybersecurity event."
+- URL: https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html
+- Published: 2026-12-09T14:27:04+00:00
+- Summary: Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale.
 
-Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.
+The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls
 
-Last week, Fortra said it took immediate precautionary measures,
-
-### 66. HashiCorp Restricts Software Releases Following Cyberattack
+### 36. Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light
 - Section: Cybersecurity — Primary
 - Source: SecurityWeek
-- URL: https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/
-- Published: 2026-12-08T13:29:32+00:00
-- Summary: Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases.
-The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek.
+- URL: https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/
+- Published: 2026-12-09T14:23:45+00:00
+- Summary: A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear.
+The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek.
 
-### 67. Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident
+### 37. This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/
+- Published: 2026-12-09T14:00:00+00:00
+- Summary: Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.
+
+### 38. Australia Post Data Breach Impacts 5.3 Million People
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/
+- Published: 2026-12-09T13:59:31+00:00
+- Summary: The hackers accessed personal, contact, and employment information, but no banking or credit card details.
+The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek.
+
+### 39. Japanese opposition party discloses data breach affecting hundreds of members
+- Section: Cybersecurity — Primary
+- Source: The Record (Recorded Future)
+- URL: https://therecord.media/japan-cyberattack-political-party
+- Published: 2026-12-09T13:45:00+00:00
+- Summary: Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.
+
+### 40. ICS Patch Tuesday: Siemens, Schneider Close Out the Year
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/
+- Published: 2026-12-09T13:39:14+00:00
+- Summary: Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched.
+The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on SecurityWeek.
+
+### 41. Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find
+- Section: Cybersecurity — Primary
+- Source: The Record (Recorded Future)
+- URL: https://therecord.media/china-anthropic-mythos-kimi
+- Published: 2026-12-09T13:00:00+00:00
+- Summary: A Chinese artificial intelligence model that anyone can download performed as well as one of the most tightly controlled American AI systems in tests of its ability to hack into simulated corporate networks, according to Britain’s AI Security Institute.
+
+### 42. Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/
+- Published: 2026-12-09T12:41:11+00:00
+- Summary: The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline.
+The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on SecurityWeek.
+
+### 43. Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root
 - Section: Cybersecurity — Primary
 - Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html
-- Published: 2026-12-08T12:50:20+00:00
-- Summary: Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.
+- URL: https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html
+- Published: 2026-12-09T12:40:00+00:00
+- Summary: Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday.
 
-The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution.
+The escape worked in gVisor's default configuration, and the last fix was shipped last week.
 
-Its Australian parent company, Megaport, halted trading in its
+Operators who run untrusted containers on gVisor
+
+### 44. Reflection Robotics’ new model aims to one-shot electronics manufacturing
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/
+- Published: 2026-12-09T12:00:00+00:00
+- Summary: It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We told him stay stealth [&#8230;]
+
+### 45. New York governor says she made ‘over 500’ reforms with the help of AI
+- Section: AI — News & Analysis
+- Source: The Verge AI
+- URL: https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms
+- Published: 2026-12-09T12:00:00+00:00
+- Summary: New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across [&#8230;]
+
+### 46. Microsoft resolves SQL Server issues caused by Windows updates
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/
+- Published: 2026-12-09T11:56:28+00:00
+- Summary: Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]
+
+### 47. Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/
+- Published: 2026-12-09T11:41:47+00:00
+- Summary: Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely.
+The post Microsoft &#8216;NemesIIS&#8217; Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek.
+
+### 48. Chrome, Firefox Updates Patch 387 Vulnerabilities
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/
+- Published: 2026-12-09T11:30:21+00:00
+- Summary: The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild.
+The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek.
+
+### 49. The Top 5 Predictions for AI Penetration Testing in 2027
+- Section: Cybersecurity — Primary
+- Source: The Hacker News
+- URL: https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html
+- Published: 2026-12-09T11:30:00+00:00
+- Summary: For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual
+
+### 50. Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure
+- Section: Cybersecurity — Primary
+- Source: The Hacker News
+- URL: https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html
+- Published: 2026-12-09T11:26:24+00:00
+- Summary: A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.
+
+The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core
+
+### 51. Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts
+- Section: Cybersecurity — Primary
+- Source: The Hacker News
+- URL: https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html
+- Published: 2026-12-09T11:07:42+00:00
+- Summary: Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.
+
+"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds
+
+### 52. Emperador ransomware uses new SystemKiller tool to disable security
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/
+- Published: 2026-12-09T11:00:00+00:00
+- Summary: A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]
+
+### 53. Cyberattacks Hit Several Munich Re Group Companies
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/
+- Published: 2026-12-09T10:54:02+00:00
+- Summary: The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.
+The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek.
+
+### 54. Ivanti warns of max-severity ITSM remote code execution flaw
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/
+- Published: 2026-12-09T10:50:25+00:00
+- Summary: ​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]
+
+### 55. Microsoft fixes boot issues caused by recent Windows updates
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/
+- Published: 2026-12-09T09:44:22+00:00
+- Summary: Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]
+
+### 56. Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/
+- Published: 2026-12-09T09:11:10+00:00
+- Summary: Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories.
+The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek.
+
+### 57. NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/
+- Published: 2026-12-09T09:00:37+00:00
+- Summary: A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]
+
+### 58. How much water and electricity does AI use?
+- Section: AI — Labs & Model Launches
+- Source: OpenAI Blog
+- URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use
+- Published: 2026-12-09T09:00:00+00:00
+- Summary: New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
+
+### 59. SAP patches max severity flaws in Commerce Cloud, API Gateway
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/
+- Published: 2026-12-09T08:25:38+00:00
+- Summary: SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]
