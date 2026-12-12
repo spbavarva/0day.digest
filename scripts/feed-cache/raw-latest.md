@@ -1,879 +1,372 @@
-# Raw feed pull — 2026-12-10 23:39 UTC
+# Raw feed pull — 2026-12-11 23:59 UTC
 
 - Window: last 14h
 - Feeds: 26 (26 ok, 0 empty, 0 error)
-- Items kept after dedup: 81 (seen-skipped: 0, near-dup-skipped: 0)
+- Items kept after dedup: 44 (seen-skipped: 2, near-dup-skipped: 0)
 
 ## Feed health
 
-- [OK] The Hacker News (8 items)
-- [OK] BleepingComputer (11 items)
-- [OK] Krebs on Security (0 items)
-- [OK] Dark Reading (5 items)
+- [OK] The Hacker News (4 items)
+- [OK] BleepingComputer (8 items)
+- [OK] Krebs on Security (1 items)
+- [OK] Dark Reading (3 items)
 - [OK] The Record (Recorded Future) (5 items)
-- [OK] SecurityWeek (9 items)
+- [OK] SecurityWeek (7 items)
 - [OK] SentinelOne Labs (1 items)
-- [OK] Cisco Talos (1 items)
+- [OK] Cisco Talos (0 items)
 - [OK] Unit 42 (Palo Alto) (1 items)
-- [OK] Flashpoint (0 items)
-- [OK] PortSwigger Research (0 items)
-- [OK] Trail of Bits (1 items)
+- [OK] Flashpoint (1 items)
+- [OK] PortSwigger Research (1 items)
+- [OK] Trail of Bits (0 items)
 - [OK] Google Project Zero (0 items)
 - [OK] Securelist (Kaspersky GReAT) (1 items)
-- [OK] OpenAI Blog (3 items)
-- [OK] Google DeepMind (2 items)
-- [OK] Google AI Blog (4 items)
-- [OK] Hugging Face Blog (2 items)
-- [OK] TechCrunch AI (8 items)
-- [OK] Simon Willison (2 items)
+- [OK] OpenAI Blog (1 items)
+- [OK] Google DeepMind (1 items)
+- [OK] Google AI Blog (0 items)
+- [OK] Hugging Face Blog (0 items)
+- [OK] TechCrunch AI (4 items)
+- [OK] Simon Willison (0 items)
 - [OK] Lilian Weng (OpenAI) (0 items)
-- [OK] The Verge AI (6 items)
-- [OK] AWS Security Blog (1 items)
+- [OK] The Verge AI (5 items)
+- [OK] AWS Security Blog (0 items)
 - [OK] AWS News Blog (0 items)
 - [OK] Google Cloud Security (1 items)
-- [OK] CISA Alerts (9 items)
+- [OK] CISA Alerts (1 items)
 
 ## Items
 
-### 1. sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)
+### 1. Google’s SynthID Detector is checking for C2PA metadata now
 - Section: AI — News & Analysis
-- Source: Simon Willison
-- URL: https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/
-- Published: 2026-12-10T23:29:13+00:00
-- Summary: sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)
-I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. 
- 
+- Source: The Verge AI
+- URL: https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
+- Published: 2026-12-11T23:13:05+00:00
+- Summary: Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [&#8230;]
 
-
-    Tags: schema-migrations, sqlite, sqlite-utils
-
-### 2. sqlite-utils 4.3
-- Section: AI — News & Analysis
-- Source: Simon Willison
-- URL: https://simonwillison.net/2026/Dec/10/sqlite-utils/
-- Published: 2026-12-10T23:17:18+00:00
-- Summary: Release: sqlite-utils 4.3
-        As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here's an example:
-sqlite-utils create-table creatures.db \
-  creatures id integer name text --pk id -R
-sqlite-utils add-column creatures.db \
-  creatures weight float --record
-
--R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file.
-Having con
-
-### 3. Exposed ransomware server reveals 238 compromised FortiGate firewalls
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/
-- Published: 2026-12-10T23:15:51+00:00
-- Summary: An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]
-
-### 4. New Palo Alto Networks PAN-OS flaw actively targeted in attacks
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/
-- Published: 2026-12-10T22:37:40+00:00
-- Summary: Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]
-
-### 5. Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping
+### 2. CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says
 - Section: Cybersecurity — Primary
 - Source: The Record (Recorded Future)
-- URL: https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand
-- Published: 2026-12-10T22:01:00+00:00
-- Summary: Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain.
+- URL: https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies
+- Published: 2026-12-11T21:22:00+00:00
+- Summary: The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.
 
-### 6. The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude
-- Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
-- Published: 2026-12-10T21:59:56+00:00
-- Summary: Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, "Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]
-
-### 7. Researchers Trick Offensive AI Agents Into Playing Video Games
+### 3. International Police Take Down Chaos Ransomware, Arrest 4
 - Section: Cybersecurity — Primary
 - Source: Dark Reading
-- URL: https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games
-- Published: 2026-12-10T21:43:49+00:00
-- Summary: The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.
+- URL: https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4
+- Published: 2026-12-11T21:13:30+00:00
+- Summary: It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.
 
-### 8. New TurnTag ICS malware changed settings in attacks on water utilities
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/
-- Published: 2026-12-10T21:38:10+00:00
-- Summary: A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]
-
-### 9. Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling
-- Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
-- Published: 2026-12-10T21:28:16+00:00
-- Summary: Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will "retain ownership" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. "Had [&#8230;]
-
-### 10. Here is Jensen Huang’s plan to stop Nvidia chip diversion
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/
-- Published: 2026-12-10T21:20:03+00:00
-- Summary: The embattled Nvidia CEO testified in Congress for the third time this month.
-
-### 11. Google engineer resigns over ‘reckless pace of AI development’
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
-- Published: 2026-12-10T21:14:59+00:00
-- Summary: After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its "reckless pace of AI development."
-
-### 12. Who Knew DNA Could Secure Data Storage?
-- Section: Cybersecurity — Primary
-- Source: Dark Reading
-- URL: https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage
-- Published: 2026-12-10T20:38:29+00:00
-- Summary: New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.
-
-### 13. Microsoft releases emergency patch for new IIS zero-day exploited in attacks
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/
-- Published: 2026-12-10T20:18:19+00:00
-- Summary: Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]
-
-### 14. ShinyHunters FBI breach exposed sensitive data of at least 100,000 people
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/
-- Published: 2026-12-10T19:39:59+00:00
-- Summary: The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]
-
-### 15. Sharing Isn't Caring: Break One System, Chill a Whole Industry
-- Section: Cybersecurity — Primary
-- Source: Dark Reading
-- URL: https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk
-- Published: 2026-12-10T19:38:50+00:00
-- Summary: Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.
-
-### 16. Google’s new Gemini transcription models are built right into the app
-- Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model
-- Published: 2026-12-10T19:29:32+00:00
-- Summary: Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, "deliver higher accuracy" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [&#8230;]
-
-### 17. The Open Data Behind Nemotron Models
-- Section: AI — Labs & Model Launches
-- Source: Hugging Face Blog
-- URL: https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
-- Published: 2026-12-10T19:15:09+00:00
-
-### 18. Planning for the holidays, and your next cybersecurity event
-- Section: Cybersecurity — Research & Threat Intel
-- Source: Cisco Talos
-- URL: https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/
-- Published: 2026-12-10T19:00:00+00:00
-- Summary: Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team's hard work during this busy season.
-
-### 19. Gemini in Chrome can now automatically apply saved AI skills
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/
-- Published: 2026-12-10T18:49:39+00:00
-- Summary: You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.
-
-### 20. Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election
+### 4. Cyberattack on investment giant Principal bars millions from accessing retirement accounts
 - Section: Cybersecurity — Primary
 - Source: The Record (Recorded Future)
-- URL: https://therecord.media/national-cyber-director-trump
-- Published: 2026-12-10T18:45:00+00:00
-- Summary: President Donald Trump’s nominee to be the next White House cyber czar offered vague plans on how to address the rise of AI-enabled hacks and restore the hollowed-out federal cyber workforce.
+- URL: https://therecord.media/principal-investments-cyberattack-disruption-for-customers
+- Published: 2026-12-11T21:02:00+00:00
+- Summary: After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.
 
-### 21. Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
-- Published: 2026-12-10T18:44:25+00:00
-- Summary: A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.
-
-Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.
-
-"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated
-
-### 22. Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment
-- Section: Cloud Security & Infrastructure
-- Source: AWS Security Blog
-- URL: https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/
-- Published: 2026-12-10T18:30:33+00:00
-- Summary: Amazon Web Services (AWS) is architected to be a secure global cloud infrastructure on which to build, migrate, and manage applications and workloads. Built to the exacting standards of the most security conscious customers around the world, we continually invest in capabilities that allow customers to achieve and maintain a high level of security when […]
-
-### 23. Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html
-- Published: 2026-12-10T18:18:28+00:00
-- Summary: Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.
-
-The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw.
-
-"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an
-
-### 24. NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited
-- Section: Cybersecurity — Research & Threat Intel
-- Source: Unit 42 (Palo Alto)
-- URL: https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
-- Published: 2026-12-10T18:07:29+00:00
-- Summary: Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance.
-The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42.
-
-### 25. ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html
-- Published: 2026-12-10T18:07:02+00:00
-- Summary: How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people.
-
-There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some
-
-### 26. Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html
-- Published: 2026-12-10T17:43:18+00:00
-- Summary: Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today.
-
-The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the
-
-### 27. Cryptography for normies
+### 5. SpaceX is building a 64-foot wall around its data center. Will it stop complaints?
 - Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai
-- Published: 2026-12-10T17:37:01+00:00
-- Summary: Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking [&#8230;]
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
+- Published: 2026-12-11T20:57:05+00:00
+- Summary: SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?
 
-### 28. Threat hunting with Wazuh: Finding threats that evade detection
+### 6. Ryanair data breach at payment provider impacts 500,000 passengers
 - Section: Cybersecurity — Primary
 - Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/
-- Published: 2026-12-10T17:28:06+00:00
-- Summary: Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]
+- URL: https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/
+- Published: 2026-12-11T20:16:48+00:00
+- Summary: Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]
 
-### 29. Fortinet warns of critical FortiManager flaw exploited in attacks
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/
-- Published: 2026-12-10T17:14:11+00:00
-- Summary: Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]
-
-### 30. Raskin demands answers from FBI director over hacks that compromised sensitive data
+### 7. Think tank rejects idea of Cyber Force, saying it would ‘create new seams’
 - Section: Cybersecurity — Primary
 - Source: The Record (Recorded Future)
-- URL: https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches
-- Published: 2026-12-10T17:09:00+00:00
-- Summary: In a letter addressed to Patel on Wednesday, Rep. Jamie Raskin of Maryland asked him to appear before the committee by the end of the year.
+- URL: https://therecord.media/nasem-report-rejects-idea-cyber-force
+- Published: 2026-12-11T19:44:00+00:00
+- Summary: The National Academies of Sciences, Engineering, and Medicine (NASEM) said it "recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service."
 
-### 31. Accurate, robust transcription for real-world audio
+### 8. Logitech Harmony cloud outage leaves TV remotes unusable for days
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/
+- Published: 2026-12-11T19:28:28+00:00
+- Summary: Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]
+
+### 9. Introducing GPT‑6.3 Astra
 - Section: AI — Labs & Model Launches
-- Source: Google DeepMind
-- URL: https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/
-- Published: 2026-12-10T17:06:40+00:00
+- Source: OpenAI Blog
+- URL: https://openai.com/index/introducing-gpt-6-3-astra
+- Published: 2026-12-11T19:00:00+00:00
+- Summary: We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
 
-### 32. Securing the agentic supply chain with VirusTotal and Wiz
-- Section: Cloud Security & Infrastructure
-- Source: Google Cloud Security
-- URL: https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz/
-- Published: 2026-12-10T17:00:00+00:00
-- Summary: As agents perform more autonomous tasks, their instructions and skills can create an unmonitored blind spot in software supply chains. These natural language instructions may look clean, but they can still harbor hidden, malicious behaviors.
-Traditional security tools scan code for known malware signatures, but they struggle to catch cognitive threats such as prompt injection, credential theft, and unauthorized system access. To detect malicious intent hidden inside agent skills, we’re introducing VirusTotal Skills Scan, the first of several security scanners included in Google Threat Intellig
-
-### 33. New updates to SynthID Detector
-- Section: AI — Labs & Model Launches
-- Source: Google AI Blog
-- URL: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
-- Published: 2026-12-10T17:00:00+00:00
-- Summary: Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.
-
-### 34. Playground is expanding to more countries and languages around the world.
-- Section: AI — Labs & Model Launches
-- Source: Google AI Blog
-- URL: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
-- Published: 2026-12-10T17:00:00+00:00
-- Summary: Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.
-
-### 35. Search Live adds new visual responses for your voice conversations.
-- Section: AI — Labs & Model Launches
-- Source: Google AI Blog
-- URL: https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
-- Published: 2026-12-10T17:00:00+00:00
-- Summary: Google Search Live now delivers visual responses to support voice conversations. Get the details.
-
-### 36. Instinct brings its AI agent to Google Messages with RCS support
+### 10. OpenAI says GPT-6.3 Astra now natively understands video and audio
 - Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/
-- Published: 2026-12-10T16:39:55+00:00
-- Summary: The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.
+- Source: The Verge AI
+- URL: https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
+- Published: 2026-12-11T19:00:00+00:00
+- Summary: OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major [&#8230;]
 
-### 37. Emperador Ransomware Attack Spills From One Company to Another
+### 11. US Labor Department coordinating with states after cyberattacks on unemployment systems
+- Section: Cybersecurity — Primary
+- Source: The Record (Recorded Future)
+- URL: https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident
+- Published: 2026-12-11T18:55:00+00:00
+- Summary: The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.
+
+### 12. NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys
 - Section: Cybersecurity — Primary
 - Source: Dark Reading
-- URL: https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another
-- Published: 2026-12-10T16:33:02+00:00
-- Summary: The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.
+- URL: https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys
+- Published: 2026-12-11T18:26:41+00:00
+- Summary: The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.
 
-### 38. Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace
+### 13. GitHub Tightens Security For Development Workflows, But Threats Persist
 - Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html
-- Published: 2026-12-10T16:23:21+00:00
-- Summary: Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday.
+- Source: Dark Reading
+- URL: https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist
+- Published: 2026-12-11T18:24:17+00:00
+- Summary: Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.
 
-His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches.
-
-The flaws sit in how the kernel handles network
-
-### 39. Our work with the Farm Bureau to support U.S. farmers
-- Section: AI — Labs & Model Launches
-- Source: Google AI Blog
-- URL: https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/
-- Published: 2026-12-10T16:00:00+00:00
-- Summary: A barn in a grass field
-
-### 40. Muse now integrates with Adobe, HubSpot, and more business platforms
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/
-- Published: 2026-12-10T16:00:00+00:00
-- Summary: Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.
-
-### 41. Cybersecurity 2027 | The Year Ahead in Agents, Trust and Resilience
+### 14. The Good, the Bad and the Ugly in Cybersecurity - Week 50 (2026)
 - Section: Cybersecurity — Research & Threat Intel
 - Source: SentinelOne Labs
-- URL: https://www.sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience/
-- Published: 2026-12-10T15:37:56+00:00
-- Summary: SentinelLABS predicts what 2027 holds for cybersecurity, from agentic intrusions and hijacked AI agents to contested attribution and stalled recoveries.
+- URL: https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-50-8/
+- Published: 2026-12-11T18:21:50+00:00
+- Summary: EU backs sanctions and police disrupt Chaos and LeakBase, Labour Party takes member systems offline, and attackers exploit NemesIIS flaw on IIS servers.
 
-### 42. Exploitation of NemesIIS .NET Framework Flaw Surges
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/
-- Published: 2026-12-10T15:31:31+00:00
-- Summary: More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads.
-The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek.
-
-### 43. Sunflower’s AI email app is designed to make your inbox a calmer place
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/
-- Published: 2026-12-10T15:20:13+00:00
-- Summary: With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.
-
-### 44. Training the next Olmo with Google Cloud TPUs
-- Section: AI — Labs & Model Launches
-- Source: Hugging Face Blog
-- URL: https://huggingface.co/blog/allenai/google-cloud-neurips
-- Published: 2026-12-10T15:05:52+00:00
-
-### 45. Investing in San Francisco
-- Section: AI — Labs & Model Launches
-- Source: OpenAI Blog
-- URL: https://openai.com/index/investing-in-san-francisco-housing
-- Published: 2026-12-10T15:00:00+00:00
-- Summary: OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.
-
-### 46. Meet the man who designed Anthropic’s wild corporate structure
-- Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei
-- Published: 2026-12-10T15:00:00+00:00
-- Summary: Today, I&#8217;m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic&#8217;s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the [&#8230;]
-
-### 47. Nscale’s Anthropic data center on hold as Nvidia’s austerity bites
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
-- Published: 2026-12-10T14:58:02+00:00
-- Summary: Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.
-
-### 48. Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/
-- Published: 2026-12-10T14:28:05+00:00
-- Summary: The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges.
-The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek.
-
-### 49. Nestlé confirms data breach after two hacking groups claim responsibility
-- Section: Cybersecurity — Primary
-- Source: The Record (Recorded Future)
-- URL: https://therecord.media/nestle-data-breach-two-groups-claim-hack
-- Published: 2026-12-10T14:21:00+00:00
-- Summary: Two cybercrime groups claimed data breaches of food and beverage giant Nestlé. The Swiss company confirmed a data breach but did not offer more specifics.
-
-### 50. Major Australian grocery chain takes down online platforms following cyber incident
-- Section: Cybersecurity — Primary
-- Source: The Record (Recorded Future)
-- URL: https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms
-- Published: 2026-12-10T14:10:00+00:00
-- Summary: The company’s CEO said at a press conference that there is no timeframe for when systems will be restored.
-
-### 51. Nestlé confirms cyberattack impacting customer, partner data
+### 15. Czech government shuts down IT systems to contain cyberattack
 - Section: Cybersecurity — Primary
 - Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/
-- Published: 2026-12-10T14:04:41+00:00
-- Summary: Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]
+- URL: https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/
+- Published: 2026-12-11T18:20:25+00:00
+- Summary: The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as "very serious and powerful." [...]
 
-### 52. Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts
+### 16. Practical steps to harden your cloud against machine-speed account takeover
+- Section: Cloud Security & Infrastructure
+- Source: Google Cloud Security
+- URL: https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/
+- Published: 2026-12-11T18:20:00+00:00
+- Summary: Autonomous systems are changing threat economics and reshaping cloud defense. Nowhere is that shift clearer today than in the account takeover (ATO) events happening to enterprises across their cloud and SaaS environments.
+Adversaries are increasingly targeting enterprise environments across all major cloud and SaaS providers, according to Mandiant investigations. Identity compromise underpinned 83% of cloud and SaaS intrusions. 
+In LLMJacking campaigns, financially-motivated actors hijack cloud credentials, API keys, and billing accounts to resell frontier AI compute, generating six-figure ch
+
+### 17. Unpatched critical orjson Python library flaws allow code execution
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/
+- Published: 2026-12-11T17:48:35+00:00
+- Summary: Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]
+
+### 18. FL Studio tells users 'please update' to fix code execution flaw
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/
+- Published: 2026-12-11T17:30:58+00:00
+- Summary: Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]
+
+### 19. Police seize Chaos ransomware sites, confirm link to BlackSuit
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/
+- Published: 2026-12-11T17:09:20+00:00
+- Summary: In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]
+
+### 20. Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data
 - Section: Cybersecurity — Primary
 - Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html
-- Published: 2026-12-10T14:00:57+00:00
-- Summary: A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure.
+- URL: https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html
+- Published: 2026-12-11T16:41:37+00:00
+- Summary: Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.
 
-The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was
+The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve
 
-### 53. Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)
-- Section: Cybersecurity — Research & Threat Intel
-- Source: Securelist (Kaspersky GReAT)
-- URL: https://securelist.com/tr/cve-2026-142748-nemesiis/122238/
-- Published: 2026-12-10T14:00:31+00:00
-- Summary: Analysis of the critical NemesIIS RCE vulnerability (CVE-2026-142748, CVSS 9.8) in .NET Framework-based ASP.NET: affected IIS and Windows Server versions, attack mechanics, and detection methods.
+### 21. Vulnerabilities in six countries’ immigration systems allow broad access to passports
+- Section: Cybersecurity — Primary
+- Source: The Record (Recorded Future)
+- URL: https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare
+- Published: 2026-12-11T16:28:00+00:00
+- Summary: Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.
 
-### 54. Honoring human rights defenders
-- Section: AI — Labs & Model Launches
-- Source: OpenAI Blog
-- URL: https://openai.com/index/honoring-human-rights-defenders
-- Published: 2026-12-10T14:00:00+00:00
-- Summary: On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
+### 22. SpaceX-inspired heat pump startup raises $320M to cool data centers
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
+- Published: 2026-12-11T16:10:27+00:00
+- Summary: Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.
 
-### 55. I wore Google’s trendy new AI glasses for a week
+### 23. Sex, drugs, and security clearances: The trouble with nationalizing AI
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/
+- Published: 2026-12-11T16:05:06+00:00
+- Summary: U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.
+
+### 24. Jensen Huang had another bad day in Congress
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/
+- Published: 2026-12-11T15:59:27+00:00
+- Summary: "I don't know if it's criminal activity or just incredible negligence," Rep. Pat Fallon told reporters. "It's just nothing good."
+
+### 25. In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/
+- Published: 2026-12-11T15:25:18+00:00
+- Summary: Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware.
+The post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban appeared first on SecurityWeek.
+
+### 26. Telecom is a Production System: Closing the Enterprise Security Blind Spot
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/
+- Published: 2026-12-11T15:01:11+00:00
+- Summary: Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]
+
+### 27. The minimalist phones are starting to figure it out
 - Section: AI — News & Analysis
 - Source: The Verge AI
-- URL: https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on
-- Published: 2026-12-10T14:00:00+00:00
-- Summary: Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top [&#8230;]
+- URL: https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore
+- Published: 2026-12-11T15:00:00+00:00
+- Summary: For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone [&#8230;]
 
-### 56. AlphaFold Kinome: Mapping the internal wiring of the cell
+### 28. Easing power grid congestion
 - Section: AI — Labs & Model Launches
 - Source: Google DeepMind
-- URL: https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
-- Published: 2026-12-10T13:59:25+00:00
-- Summary: AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.
+- URL: https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
+- Published: 2026-12-11T14:59:34+00:00
+- Summary: CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.
 
-### 57. Nestle Confirms Hackers Accessed Employee and Consumer Data
+### 29. Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?
 - Section: Cybersecurity — Primary
 - Source: SecurityWeek
-- URL: https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/
-- Published: 2026-12-10T13:25:16+00:00
-- Summary: The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data.
-The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek.
+- URL: https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/
+- Published: 2026-12-11T14:15:00+00:00
+- Summary: Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover.
+The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on SecurityWeek.
 
-### 58. Palantir alums hit $1.35B valuation betting on what AI coding tools miss
+### 30. IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/
+- Published: 2026-12-11T14:00:00+00:00
+- Summary: Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure.
+The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWeek.
+
+### 31. Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
+- Section: Cybersecurity — Primary
+- Source: The Hacker News
+- URL: https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
+- Published: 2026-12-11T13:37:18+00:00
+- Summary: Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.
+
+The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.
+
+The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents
+
+### 32. GitHub Confirms Customer Data Stolen in May Cyberattack
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/
+- Published: 2026-12-11T13:32:50+00:00
+- Summary: A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers.
+The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek.
+
+### 33. Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model
+- Section: Cybersecurity — Primary
+- Source: Krebs on Security
+- URL: https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/
+- Published: 2026-12-11T13:07:34+00:00
+- Summary: Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name "Enigmoss" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.
+
+### 34. Meta’s Muse Charm is a little too cute
 - Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
-- Published: 2026-12-10T13:00:00+00:00
-- Summary: Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.
+- Source: The Verge AI
+- URL: https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review
+- Published: 2026-12-11T13:00:00+00:00
+- Summary: The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't [&#8230;]
 
-### 59. AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says
+### 35. Elizabeth Warren is sharpening her knives for the AI industry
+- Section: AI — News & Analysis
+- Source: The Verge AI
+- URL: https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang
+- Published: 2026-12-11T13:00:00+00:00
+- Summary: Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. "Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause," Warren said in a speech at [&#8230;]
+
+### 36. Inside Pentera Apps: How an AI Agent Reasons Through an Attack
+- Section: Cybersecurity — Primary
+- Source: The Hacker News
+- URL: https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html
+- Published: 2026-12-11T12:40:00+00:00
+- Summary: Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.
+
+But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it.
+
+The investigation was part of a 202-minute assessment by Pentera
+
+### 37. Authorities Dismantle Chaos Ransomware Infrastructure
 - Section: Cybersecurity — Primary
 - Source: SecurityWeek
-- URL: https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/
-- Published: 2026-12-10T12:29:25+00:00
-- Summary: The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability.
-The post AI Attacks Hit at Least 17 States&#8217; Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on SecurityWeek.
+- URL: https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/
+- Published: 2026-12-11T12:15:28+00:00
+- Summary: Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine.
+The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek.
 
-### 60. ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix
+### 38. GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories
 - Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/
-- Published: 2026-12-10T12:15:11+00:00
-- Summary: ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]
+- Source: The Hacker News
+- URL: https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html
+- Published: 2026-12-11T12:00:03+00:00
+- Summary: The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.
 
-### 61. 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs
+Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review.
+
+That information sat in the company's
+
+### 39. CISA Adds One Known Exploited Vulnerability to Catalog
+- Section: Government / Advisory
+- Source: CISA Alerts
+- URL: https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog
+- Published: 2026-12-11T12:00:00+00:00
+- Summary: CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
+
+CVE-2026-140097&nbsp;Vite Improper Encoding or Escaping of Output Vulnerability
+
+This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.
+Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Cata
+
+### 40. Avant Data Breach Impacts Close to 11 Million People
 - Section: Cybersecurity — Primary
 - Source: SecurityWeek
-- URL: https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/
-- Published: 2026-12-10T12:14:25+00:00
-- Summary: The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide.
-The post 10th Known ICS Malware &#8216;Turntag&#8217; Hit Hundreds of PLCs appeared first on SecurityWeek.
+- URL: https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/
+- Published: 2026-12-11T11:54:55+00:00
+- Summary: With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026.
+The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek.
 
-### 62. Unpatched critical vulnerabilities in orjson
+### 41. DOM Invader v3
 - Section: Cybersecurity — Research & Threat Intel
-- Source: Trail of Bits
-- URL: https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
-- Published: 2026-12-10T12:00:00+00:00
-- Summary: Unpatched vulnerabilities in orjson, a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams demonstrated code execution in their tests. We consider these vulnerabilities to be a severe risk, as about 3,000 packages depend on orjson directly and 17,000 depend on it indirectly; the library is downloaded around eight million times per day.
-There is no patched upstream rele
-
-### 63. Additional privacy information for Australian users
-- Section: AI — Labs & Model Launches
-- Source: OpenAI Blog
-- URL: https://openai.com/policies/au-privacy-information
-- Published: 2026-12-10T12:00:00+00:00
-- Summary: Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.
-
-### 64. CISA Adds Four Known Exploited Vulnerabilities to Catalog
-- Section: Government / Advisory
-- Source: CISA Alerts
-- URL: https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog
-- Published: 2026-12-10T12:00:00+00:00
-- Summary: CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
-
-CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability&nbsp;
-CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability&nbsp;
-CVE-2026-136858 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability&nbsp;
-CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability&nbsp;
-
-These types of vulnerabilities are a frequent attack vector for 
-
-### 65. Systerel S2OPC
-- Section: Government / Advisory
-- Source: CISA Alerts
-- URL: https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06
-- Published: 2026-12-10T12:00:00+00:00
-- Summary: View CSAF
-Summary
-Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry.
-The following versions of Systerel S2OPC are affected:
-
-S2OPC &gt;=1.0.0|&lt;1.7.4 (CVE-2026-142466)
-
-
-
-
-
-CVSS
-Vendor
-Equipment
-
-
-
-
-v3 6.5
-Systerel
-S2OPC
-
-
-
-
-
-
-1 Vulnerability
-
-
-
-
-Missing Authentication for Critical Function
-
-
-
-
-Background
-
-Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transportation Systems
-Countries/Areas Deployed: Europe, North America
-Company Headquarters Location: France
-
-
-Vulnerabilities
-
-CVE-2026-142466
-When S2OPC runs as a Discovery Serve
-
-### 66. Sunhillo Sureline
-- Section: Government / Advisory
-- Source: CISA Alerts
-- URL: https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05
-- Published: 2026-12-10T12:00:00+00:00
-- Summary: View CSAF
-Summary
-Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device.
-The following versions of Sunhillo Sureline are affected:
-
-Sureline &lt;9.1.5 (CVE-2026-105819, CVE-2026-112350, CVE-2026-112351, CVE-2026-112352, CVE-2026-119676, CVE-2026-91031)
-
-
-
-
-
-CVSS
-Vendor
-Equipment
-
-
-
-
-v3 9.8
-Sunhillo
-Sureline
-
-
-
-
-
-
-5 Vulnerabilities
-
-
-
-
-Use of Hard-coded Credentials, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Improper Neutralization of Special Elemen
-
-### 67. Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition
-- Section: Government / Advisory
-- Source: CISA Alerts
-- URL: https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01
-- Published: 2026-12-10T12:00:00+00:00
-- Summary: View CSAF
-Summary
-Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition.
-The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected:
-
-AWS Injector (Kinesis / DynamoDB) &gt;=4.0.17|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908)
-Azure Injector (IoT Hub / IoT Central / IoT Edge Hub / Event Hub) &gt;=4.0.17|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908)
-Google Cloud In
-
-### 68. Dynon SkyView HDX EFIS
-- Section: Government / Advisory
-- Source: CISA Alerts
-- URL: https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03
-- Published: 2026-12-10T12:00:00+00:00
-- Summary: View CSAF
-Summary
-Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product.
-The following versions of Dynon SkyView HDX EFIS are affected:
-
-SkyView HDX SV-HDX1100 &lt;=16.7.2.12073 (CVE-2026-126927, CVE-2026-126928, CVE-2026-126929, CVE-2026-126930)
-SkyView HDX SV-HDX800 &lt;=16.7.2.12073 (CVE-2026-126927, CVE-2026-126928, CVE-2026-126929, CVE-2026-126930)
-
-
-
-
-
-CVSS
-Vendor
-Equipment
-
-
-
-
-v3 9.3
-Dynon
-SkyView HDX SV-HDX1100
-
-
-
-
-
-
-2 Vulnerabilities
-
-
-
-
-Missing Authe
-
-### 69. Sungrow Logger1000A
-- Section: Government / Advisory
-- Source: CISA Alerts
-- URL: https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04
-- Published: 2026-12-10T12:00:00+00:00
-- Summary: View CSAF
-Summary
-Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials.
-The following versions of Sungrow Logger1000A are affected:
-
-Logger1000A
-
-
-
-
-
-CVSS
-Vendor
-Equipment
-
-
-
-
-v3 9.9
-Sungrow
-Logger1000A
-
-
-
-
-
-
-4 Vulnerabilities
-
-
-
-
-Use of Hard-coded Credentials, Hidden Functionality, Improper Verification of Cryptographic Signature, Use of Hard-coded Cryptographic Key
-
-
-
-
-Background
-
-Critical Infrastructure Sectors: Energy
-Countries/Areas Deployed: Worldwide
-Compa
-
-### 70. CyberPower Systems PowerPanel Business Edition (PPBE)
-- Section: Government / Advisory
-- Source: CISA Alerts
-- URL: https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02
-- Published: 2026-12-10T12:00:00+00:00
-- Summary: View CSAF
-Summary
-Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code.
-The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected:
-
-PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004)
-
-
-
-
-
-CVSS
-Vendor
-Equipment
-
-
-
-
-v3 9.1
-CyberPower
-PowerPanel Business
-
-
-
-
-
-
-2 Vulnerabilities
-
-
-
-
-Unrestricted Upload of File with Dangerous Type, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')
-
-
-
-
-Background
-
-Critical Infrastructure Sectors: Energy, Water and Wastewater Systems, He
-
-### 71. Mindray TE5, TE7, TE7 Max Ultrasound Machines
-- Section: Government / Advisory
-- Source: CISA Alerts
-- URL: https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01
-- Published: 2026-12-10T12:00:00+00:00
-- Summary: View CSAF
-Summary
-Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials.
-The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected:
-
-TE7 Max &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826)
-TE5 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826)
-TE7 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826)
-
-
-
-
-
-CVSS
-Vendor
-Equipment
-
-
-
-
-v3 7.5
-Mindray
-
-### 72. Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching
-- Section: Government / Advisory
-- Source: CISA Alerts
-- URL: https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching
-- Published: 2026-12-10T12:00:00+00:00
-- Summary: Purpose
-CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748, known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing data and causing disruptions to online services. This vulnerability is present in the following .NET Fra
-
-### 73. Fortinet Warns of Exploited FortiManager Vulnerability
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/
-- Published: 2026-12-10T11:32:54+00:00
-- Summary: Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests.
-The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek.
-
-### 74. Glucose Monitor Bugs Could Open Door to Fatal Overdoses
-- Section: Cybersecurity — Primary
-- Source: Dark Reading
-- URL: https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses
-- Published: 2026-12-10T11:20:00+00:00
-- Summary: Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.
-
-### 75. The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html
-- Published: 2026-12-10T11:19:29+00:00
-- Summary: Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators.
-
-But this time, it could be an attacker.
-
-How would your team tell the difference?
-
-In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday
-
-### 76. 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/
-- Published: 2026-12-10T11:00:00+00:00
-- Summary: Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. 
-The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control appeared first on SecurityWeek.
-
-### 77. Microsoft fixes printing issues triggered by security updates
+- Source: PortSwigger Research
+- URL: https://portswigger.net/research/dom-invader-v3
+- Published: 2026-12-11T11:02:56+00:00
+- Summary: The next invasion DOM Invader has been rewritten from the ground up. Version 3 is a new extension, written in TypeScript, that ships in Burp's browser in place of the original. Everything the original
+
+### 42. GitHub says hackers breached 4,300 internal repos in May incident
 - Section: Cybersecurity — Primary
 - Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/
-- Published: 2026-12-10T10:52:26+00:00
-- Summary: Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]
+- URL: https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/
+- Published: 2026-12-11T10:58:58+00:00
+- Summary: In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]
 
-### 78. F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities
+### 43. Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability
 - Section: Cybersecurity — Primary
 - Source: SecurityWeek
-- URL: https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/
-- Published: 2026-12-10T10:47:11+00:00
-- Summary: The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks.
-The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek.
+- URL: https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/
+- Published: 2026-12-11T10:42:05+00:00
+- Summary: CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS).
+The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek.
 
-### 79. Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html
-- Published: 2026-12-10T10:45:54+00:00
-- Summary: Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent.
-
-"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box," the tech giant said. "The command downloads an installer that adds a malicious PDF
-
-### 80. Xage Security Raises $65 Million to Expand Zero Trust Platform
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/
-- Published: 2026-12-10T10:00:00+00:00
-- Summary: The critical infrastructure security company extends its access controls to enterprise AI agents.
-The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek.
-
-### 81. Cisco warns of new Secure Email Gateway zero-day exploited in attacks
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/
-- Published: 2026-12-10T09:44:22+00:00
-- Summary: Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]
+### 44. How we use ML tools to detect lateral movement
+- Section: Cybersecurity — Research & Threat Intel
+- Source: Securelist (Kaspersky GReAT)
+- URL: https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/
+- Published: 2026-12-11T10:00:07+00:00
+- Summary: Kaspersky experts have built an ML algorithm for detecting lateral movement. In this post, we share our experience and explain how AI pre-investigation works.
