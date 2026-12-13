@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T22:49:36.371212+00:00",
+  "generated_at": "2026-12-13T22:24:48.946149+00:00",
   "window_hours": 14,
   "feed_count": 26,
   "feeds_ok": 26,
   "feeds_empty": 0,
   "feeds_error": 0,
-  "item_count": 15,
+  "item_count": 6,
   "seen_skipped": 0,
   "near_dup_skipped": 0,
   "feeds": [
@@ -14,7 +14,7 @@
       "name": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "status": "ok",
-      "items": 4,
+      "items": 0,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "status": "ok",
-      "items": 3,
+      "items": 1,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "name": "SecurityWeek",
       "url": "https://feeds.feedburner.com/securityweek",
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "name": "PortSwigger Research",
       "url": "https://portswigger.net/research/rss",
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "error": null
     },
     {
@@ -158,7 +158,7 @@
       "name": "TechCrunch AI",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "status": "ok",
-      "items": 3,
+      "items": 4,
       "error": null
     },
     {
@@ -166,7 +166,7 @@
       "name": "Simon Willison",
       "url": "https://simonwillison.net/atom/everything/",
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "error": null
     },
     {
@@ -182,7 +182,7 @@
       "name": "The Verge AI",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "status": "ok",
-      "items": 3,
+      "items": 0,
       "error": null
     },
     {
@@ -221,123 +221,51 @@
   "items": [
     {
       "section": "AI \u2014 News & Analysis",
-      "source": "TechCrunch AI",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "published": "2026-12-12T20:50:56+00:00",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
-    },
-    {
-      "section": "AI \u2014 News & Analysis",
-      "source": "The Verge AI",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "published": "2026-12-12T19:13:02+00:00",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]"
+      "source": "Simon Willison",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "published": "2026-12-13T22:16:51+00:00",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.\nI'll share some of my own experiments and dig into how it achieved these results.\n2D animated AI mega-slop\nMatthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself.\nI ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination:\n\n  \n\nA"
     },
     {
       "section": "AI \u2014 News & Analysis",
       "source": "TechCrunch AI",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "published": "2026-12-12T18:00:00+00:00",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "BleepingComputer",
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "published": "2026-12-12T17:50:56+00:00",
-      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]"
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "published": "2026-12-13T21:51:05+00:00",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
     },
     {
       "section": "AI \u2014 News & Analysis",
       "source": "TechCrunch AI",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "published": "2026-12-12T17:27:55+00:00",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November."
+      "title": "Claude users\u2019 biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "published": "2026-12-13T19:33:17+00:00",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
     },
     {
       "section": "AI \u2014 News & Analysis",
-      "source": "The Verge AI",
-      "title": "OpenAI\u2019s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "published": "2026-12-12T17:24:57+00:00",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]"
-    },
-    {
-      "section": "Cybersecurity \u2014 Research & Threat Intel",
-      "source": "PortSwigger Research",
-      "title": "Pwned as intended: weaponizing documentation at scale",
-      "url": "https://portswigger.net/research/pwned-as-intended",
-      "published": "2026-12-12T17:00:00+00:00",
-      "summary": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-"
+      "source": "TechCrunch AI",
+      "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "published": "2026-12-13T16:00:00+00:00",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
     },
     {
       "section": "Cybersecurity \u2014 Primary",
       "source": "BleepingComputer",
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "published": "2026-12-12T15:16:54+00:00",
-      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "BleepingComputer",
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-      "published": "2026-12-12T14:10:19+00:00",
-      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]"
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "published": "2026-12-13T15:26:13+00:00",
+      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]"
     },
     {
       "section": "AI \u2014 News & Analysis",
-      "source": "The Verge AI",
-      "title": "AI fan films have none of their low-budget predecessors\u2019 human charm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "published": "2026-12-12T12:00:00+00:00",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Hacker News",
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "published": "2026-12-12T11:48:35+00:00",
-      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Hacker News",
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-      "published": "2026-12-12T10:53:27+00:00",
-      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Hacker News",
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "published": "2026-12-12T10:10:06+00:00",
-      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "SecurityWeek",
-      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
-      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
-      "published": "2026-12-12T10:06:50+00:00",
-      "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.\nThe post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek."
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Hacker News",
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "published": "2026-12-12T09:44:28+00:00",
-      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat"
+      "source": "TechCrunch AI",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "published": "2026-12-13T15:00:00+00:00",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
     }
   ]
 }
