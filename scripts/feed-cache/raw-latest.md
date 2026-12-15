@@ -1,33 +1,33 @@
-# Raw feed pull — 2026-12-12 22:49 UTC
+# Raw feed pull — 2026-12-15 13:08 UTC
 
 - Window: last 14h
 - Feeds: 26 (26 ok, 0 empty, 0 error)
-- Items kept after dedup: 15 (seen-skipped: 0, near-dup-skipped: 0)
+- Items kept after dedup: 22 (seen-skipped: 0, near-dup-skipped: 0)
 
 ## Feed health
 
-- [OK] The Hacker News (4 items)
-- [OK] BleepingComputer (3 items)
+- [OK] The Hacker News (3 items)
+- [OK] BleepingComputer (5 items)
 - [OK] Krebs on Security (0 items)
 - [OK] Dark Reading (0 items)
 - [OK] The Record (Recorded Future) (0 items)
-- [OK] SecurityWeek (1 items)
+- [OK] SecurityWeek (6 items)
 - [OK] SentinelOne Labs (0 items)
 - [OK] Cisco Talos (0 items)
 - [OK] Unit 42 (Palo Alto) (0 items)
 - [OK] Flashpoint (0 items)
-- [OK] PortSwigger Research (1 items)
+- [OK] PortSwigger Research (0 items)
 - [OK] Trail of Bits (0 items)
 - [OK] Google Project Zero (0 items)
-- [OK] Securelist (Kaspersky GReAT) (0 items)
+- [OK] Securelist (Kaspersky GReAT) (1 items)
 - [OK] OpenAI Blog (0 items)
 - [OK] Google DeepMind (0 items)
 - [OK] Google AI Blog (0 items)
 - [OK] Hugging Face Blog (0 items)
-- [OK] TechCrunch AI (3 items)
-- [OK] Simon Willison (0 items)
+- [OK] TechCrunch AI (4 items)
+- [OK] Simon Willison (1 items)
 - [OK] Lilian Weng (OpenAI) (0 items)
-- [OK] The Verge AI (3 items)
+- [OK] The Verge AI (2 items)
 - [OK] AWS Security Blog (0 items)
 - [OK] AWS News Blog (0 items)
 - [OK] Google Cloud Security (0 items)
@@ -35,118 +35,178 @@
 
 ## Items
 
-### 1. Google may have paused its work with data labeling startup Mercor
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
-- Published: 2026-12-12T20:50:56+00:00
-- Summary: The news is ostensibly unrelated to accusations about Mercor's business in China.
-
-### 2. Researchers derailed AI cyberattacks with video games
-- Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
-- Published: 2026-12-12T19:13:02+00:00
-- Summary: Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]
-
-### 3. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
-- Published: 2026-12-12T18:00:00+00:00
-- Summary: Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.
-
-### 4. EVE Online data breach exposes players' real-world identities
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/
-- Published: 2026-12-12T17:50:56+00:00
-- Summary: Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]
-
-### 5. OpenAI reportedly sees major revenue slowdown
-- Section: AI — News & Analysis
-- Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
-- Published: 2026-12-12T17:27:55+00:00
-- Summary: OpenAI reportedly missed most of its revenue targets in November.
-
-### 6. OpenAI’s new water and power numbers are missing the big picture
-- Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
-- Published: 2026-12-12T17:24:57+00:00
-- Summary: OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]
-
-### 7. Pwned as intended: weaponizing documentation at scale
-- Section: Cybersecurity — Research & Threat Intel
-- Source: PortSwigger Research
-- URL: https://portswigger.net/research/pwned-as-intended
-- Published: 2026-12-12T17:00:00+00:00
-- Summary: TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-
-
-### 8. AI-powered cyberattacks can be disrupted by Tetris, Breakout
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/
-- Published: 2026-12-12T15:16:54+00:00
-- Summary: AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]
-
-### 9. Mobile Apps Are on the Front Line of Financial Cybercrime
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/
-- Published: 2026-12-12T14:10:19+00:00
-- Summary: AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]
-
-### 10. AI fan films have none of their low-budget predecessors’ human charm
-- Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman
-- Published: 2026-12-12T12:00:00+00:00
-- Summary: Most of this year's bigger AI "films" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]
-
-### 11. Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html
-- Published: 2026-12-12T11:48:35+00:00
-- Summary: A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.
-
-It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their
-
-### 12. HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
-- Published: 2026-12-12T10:53:27+00:00
-- Summary: A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly.
-
-HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for
-
-### 13. NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html
-- Published: 2026-12-12T10:10:06+00:00
-- Summary: Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.
-
-On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the
-
-### 14. AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million
+### 1. Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations
 - Section: Cybersecurity — Primary
 - Source: SecurityWeek
-- URL: https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/
-- Published: 2026-12-12T10:06:50+00:00
-- Summary: The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.
-The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek.
+- URL: https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/
+- Published: 2026-12-15T12:54:33+00:00
+- Summary: Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates.
+The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek.
 
-### 15. Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory
+### 2. UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/
+- Published: 2026-12-15T12:41:58+00:00
+- Summary: CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues
+
+### 3. Vulnerability Exploited in Chrome Among 347 Fixed by Apple
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/
+- Published: 2026-12-15T12:28:46+00:00
+- Summary: Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses.
+The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek.
+
+### 4. Claude now lets you create widgets on iOS and Android
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/
+- Published: 2026-12-15T12:24:20+00:00
+- Summary: Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.
+
+### 5. Webinar Today: Testing and Verifying AI Agents
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/
+- Published: 2026-12-15T12:00:00+00:00
+- Summary: From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination
+The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek.
+
+### 6. Neuralwatt says it can double inference capacity without new power plants — here’s how
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/
+- Published: 2026-12-15T12:00:00+00:00
+- Summary: Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.
+
+### 7. In 2026, AI entertainment was still too sloppy for its own good
+- Section: AI — News & Analysis
+- Source: The Verge AI
+- URL: https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky
+- Published: 2026-12-15T12:00:00+00:00
+- Summary: Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how [&#8230;]
+
+### 8. US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/
+- Published: 2026-12-15T11:37:57+00:00
+- Summary: Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government.
+The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek.
+
+### 9. Fujifilm issues warning as vibe-coded firmware goes viral
+- Section: AI — News & Analysis
+- Source: The Verge AI
+- URL: https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software
+- Published: 2026-12-15T11:30:59+00:00
+- Summary: Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than "Genuine Software" on its digital cameras may "cause damage" to the device [&#8230;]
+
+### 10. Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/
+- Published: 2026-12-15T11:29:22+00:00
+- Summary: Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million.
+The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek.
+
+### 11. Woolworths reports $180 million sales loss after cyberattacks
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/
+- Published: 2026-12-15T11:14:19+00:00
+- Summary: Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]
+
+### 12. Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands
 - Section: Cybersecurity — Primary
 - Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html
-- Published: 2026-12-12T09:44:28+00:00
-- Summary: Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.
+- URL: https://thehackernews.com/2026/12/citizen-developer-security-why-every.html
+- Published: 2026-12-15T11:00:00+00:00
+- Summary: TL;DR:
 
-Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.
 
-The company's threat
+  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.
+  Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from
+
+### 13. Microsoft warns of freezes, performance issues on PCs without TPM
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/
+- Published: 2026-12-15T09:54:27+00:00
+- Summary: Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]
+
+### 14. Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers
+- Section: Cybersecurity — Primary
+- Source: The Hacker News
+- URL: https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html
+- Published: 2026-12-15T09:27:30+00:00
+- Summary: Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.
+
+The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution.
+
+"Named NemesIIS Autohunt by its authors, the worm is designed to discover,
+
+### 15. Hackers automate NemesIIS exploitation with self-spreading malware
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/
+- Published: 2026-12-15T08:55:30+00:00
+- Summary: New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]
+
+### 16. Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT
+- Section: Cybersecurity — Research & Threat Intel
+- Source: Securelist (Kaspersky GReAT)
+- URL: https://securelist.com/tr/valleyrat-targets-belarus/122281/
+- Published: 2026-12-15T08:48:06+00:00
+- Summary: We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.
+
+### 17. Microsoft pushes emergency hotpatch for Windows startup issues
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/
+- Published: 2026-12-15T08:47:51+00:00
+- Summary: Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]
+
+### 18. 19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes
+- Section: Cybersecurity — Primary
+- Source: The Hacker News
+- URL: https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html
+- Published: 2026-12-15T08:46:42+00:00
+- Summary: Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers.
+
+The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking
+
+### 19. Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel
+- Section: Cybersecurity — Primary
+- Source: SecurityWeek
+- URL: https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/
+- Published: 2026-12-15T07:56:38+00:00
+- Summary: Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months.
+The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek.
+
+### 20. Barnes & Noble discloses data breach exposing customer info
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/
+- Published: 2026-12-15T07:29:12+00:00
+- Summary: US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]
+
+### 21. Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/
+- Published: 2026-12-15T00:46:47+00:00
+- Summary: Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.
+
+### 22. Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)
+- Section: AI — News & Analysis
+- Source: Simon Willison
+- URL: https://simonwillison.net/2026/Dec/14/refactoring-tables/
+- Published: 2026-12-14T23:52:55+00:00
+- Summary: Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14)
+Today's demo is a feature that I just landed but have not yet released in an alpha - "extract columns" (PR here), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table.
+I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a trend for Datasette features.
+ 
+
+
+    Tags: youtube, datasette, sqlite-utils
