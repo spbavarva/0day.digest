@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T13:53:20.653614+00:00",
+  "generated_at": "2026-12-19T20:01:00.744349+00:00",
   "window_hours": 14,
   "feed_count": 26,
   "feeds_ok": 26,
   "feeds_empty": 0,
   "feeds_error": 0,
-  "item_count": 33,
+  "item_count": 11,
   "seen_skipped": 0,
   "near_dup_skipped": 0,
   "feeds": [
@@ -14,7 +14,7 @@
       "name": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "status": "ok",
-      "items": 9,
+      "items": 3,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "status": "ok",
-      "items": 5,
+      "items": 2,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "name": "Dark Reading",
       "url": "https://www.darkreading.com/rss.xml",
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "name": "The Record (Recorded Future)",
       "url": "https://therecord.media/feed",
       "status": "ok",
-      "items": 3,
+      "items": 0,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "name": "SecurityWeek",
       "url": "https://feeds.feedburner.com/securityweek",
       "status": "ok",
-      "items": 5,
+      "items": 2,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "name": "SentinelOne Labs",
       "url": "https://www.sentinelone.com/feed/",
       "status": "ok",
-      "items": 2,
+      "items": 0,
       "error": null
     },
     {
@@ -126,7 +126,7 @@
       "name": "OpenAI Blog",
       "url": "https://openai.com/blog/rss.xml",
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "error": null
     },
     {
@@ -158,7 +158,7 @@
       "name": "TechCrunch AI",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "status": "ok",
-      "items": 3,
+      "items": 0,
       "error": null
     },
     {
@@ -166,7 +166,7 @@
       "name": "Simon Willison",
       "url": "https://simonwillison.net/atom/everything/",
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "error": null
     },
     {
@@ -182,7 +182,7 @@
       "name": "The Verge AI",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
       "status": "ok",
-      "items": 1,
+      "items": 3,
       "error": null
     },
     {
@@ -190,7 +190,7 @@
       "name": "AWS Security Blog",
       "url": "https://aws.amazon.com/blogs/security/feed/",
       "status": "ok",
-      "items": 2,
+      "items": 0,
       "error": null
     },
     {
@@ -206,7 +206,7 @@
       "name": "Google Cloud Security",
       "url": "https://cloudblog.withgoogle.com/products/identity-security/rss/",
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "error": null
     },
     {
@@ -220,268 +220,92 @@
   ],
   "items": [
     {
+      "section": "Cybersecurity \u2014 Primary",
+      "source": "BleepingComputer",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "published": "2026-12-19T15:26:32+00:00",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]"
+    },
+    {
+      "section": "Cybersecurity \u2014 Primary",
+      "source": "BleepingComputer",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "published": "2026-12-19T15:17:34+00:00",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]"
+    },
+    {
       "section": "AI \u2014 News & Analysis",
       "source": "The Verge AI",
-      "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "published": "2026-12-17T13:30:00+00:00",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically [&#8230;]"
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published": "2026-12-19T15:00:00+00:00",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]"
     },
     {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "BleepingComputer",
-      "title": "TikTok fined $2 bilion in Europe over addictive design",
-      "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-      "published": "2026-12-17T13:24:48+00:00",
-      "summary": "The European Commission has fined TikTok a record \u20ac1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]"
-    },
-    {
-      "section": "Cybersecurity \u2014 Research & Threat Intel",
-      "source": "SentinelOne Labs",
-      "title": "SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses",
-      "url": "https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/",
-      "published": "2026-12-17T13:00:01+00:00",
-      "summary": "Read how SentinelOne and CMU CyLab's Cyber Autonomy Initiative is advancing autonomous cyber defense through realistic testing and human-AI collaboration."
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Record (Recorded Future)",
-      "title": "Germany commandeers Android malware to alert victims to device infections",
-      "url": "https://therecord.media/germany-android-malware-infection",
-      "published": "2026-12-17T13:00:00+00:00",
-      "summary": "Germany\u2019s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected."
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Hacker News",
-      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-      "published": "2026-12-17T12:57:41+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n\"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval."
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Hacker News",
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-      "published": "2026-12-17T12:40:00+00:00",
-      "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven\u2019t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbsp;\n\nOn December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "SecurityWeek",
-      "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-      "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-      "published": "2026-12-17T12:34:51+00:00",
-      "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.\nThe post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek."
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "BleepingComputer",
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "published": "2026-12-17T12:21:42+00:00",
-      "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "SecurityWeek",
-      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-      "published": "2026-12-17T11:53:15+00:00",
-      "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.\nThe post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek."
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Hacker News",
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "published": "2026-12-17T11:30:39+00:00",
-      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.\n\nThe FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "BleepingComputer",
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "published": "2026-12-17T11:19:46+00:00",
-      "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "SecurityWeek",
-      "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-      "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-      "published": "2026-12-17T10:54:33+00:00",
-      "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.\nThe post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek."
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "SecurityWeek",
-      "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-      "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-      "published": "2026-12-17T10:37:49+00:00",
-      "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.\nThe post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek."
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "BleepingComputer",
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "published": "2026-12-17T10:00:00+00:00",
-      "summary": "A new Android malware called GhostBroker,\u00a0distributed through a fraudulent investment platform,\u00a0is packing more than 100 exploits to root devices. [...]"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Record (Recorded Future)",
-      "title": "Scammers deploy new Android and iOS malware to target victims\u2019 crypto savings",
-      "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
-      "published": "2026-12-17T10:00:00+00:00",
-      "summary": "Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment platform known as AuroraEx."
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Hacker News",
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "published": "2026-12-17T08:47:35+00:00",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\n\"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Hacker News",
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "published": "2026-12-17T08:36:28+00:00",
-      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.\n\nThe appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\"\n\nThe flaw, tracked"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Hacker News",
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "published": "2026-12-17T08:30:11+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.\n\nThe activity, observed by Proofpoint between November 2025 and September 2026, revolves"
-    },
-    {
-      "section": "Cybersecurity \u2014 Research & Threat Intel",
-      "source": "SentinelOne Labs",
-      "title": "ARTEX Inside the Enterprise | Less Than the Hype, a Preview of What\u2019s Coming",
-      "url": "https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming/",
-      "published": "2026-12-17T08:06:00+00:00",
-      "summary": "Learn how SentinelOne and Incalmo's 168-run test of ARTEX revealed that raw AI models beat the loud, costly framework and why model capability is the risk."
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Hacker News",
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "published": "2026-12-17T08:01:26+00:00",
-      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired.\n\n\"The incident that"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Hacker News",
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "published": "2026-12-17T07:14:15+00:00",
-      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "Dark Reading",
-      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-      "published": "2026-12-17T06:00:00+00:00",
-      "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies."
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "SecurityWeek",
-      "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-      "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-      "published": "2026-12-17T05:31:30+00:00",
-      "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.\nThe post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek."
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Hacker News",
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "published": "2026-12-17T05:16:22+00:00",
-      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator.\n\nPatches for the vulnerability"
+      "section": "AI \u2014 News & Analysis",
+      "source": "The Verge AI",
+      "title": "Of course AI can\u2019t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "published": "2026-12-19T14:00:00+00:00",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]"
     },
     {
       "section": "AI \u2014 News & Analysis",
-      "source": "TechCrunch AI",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "published": "2026-12-17T04:53:24+00:00",
-      "summary": "Higgsfield\u2019s co-founder explains what\u2019s fueling the AI video startup\u2019s rapid growth and how it aims to stay ahead of competitors."
+      "source": "The Verge AI",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "published": "2026-12-19T13:00:00+00:00",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [&#8230;]"
+    },
+    {
+      "section": "Cybersecurity \u2014 Primary",
+      "source": "SecurityWeek",
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "published": "2026-12-19T12:58:06+00:00",
+      "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.\nThe post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek."
+    },
+    {
+      "section": "Cybersecurity \u2014 Primary",
+      "source": "SecurityWeek",
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "published": "2026-12-19T12:24:27+00:00",
+      "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.\nThe post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek."
+    },
+    {
+      "section": "Cybersecurity \u2014 Primary",
+      "source": "The Hacker News",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "published": "2026-12-19T07:23:54+00:00",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.\n\nA kernel fix has been available since October. Horn ran the test on a modified kernel that widened the"
+    },
+    {
+      "section": "Cybersecurity \u2014 Primary",
+      "source": "The Hacker News",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "published": "2026-12-19T06:57:04+00:00",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said.\n\nThe company has described Interests as"
+    },
+    {
+      "section": "Cybersecurity \u2014 Primary",
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "published": "2026-12-19T06:49:06+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.\n\nThe pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux"
     },
     {
       "section": "Cloud Security & Infrastructure",
-      "source": "AWS Security Blog",
-      "title": "What to do when you suspect a security event in your AWS account",
-      "url": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
-      "published": "2026-12-17T02:31:25+00:00",
-      "summary": "If you think your Amazon Web Services (AWS) account has been involved in a security event, open an AWS Support Case with AWS now and preserve evidence until you decide, with your business and legal stakeholders, which resources to change or remove. This guide covers the first day, how to recover, and which preventive guardrails [\u2026]"
-    },
-    {
-      "section": "Cloud Security & Infrastructure",
-      "source": "AWS Security Blog",
-      "title": "Accelerating PQC migration on AWS",
-      "url": "https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/",
-      "published": "2026-12-17T01:58:49+00:00",
-      "summary": "In early December, Amazon, along with other technology providers including Anthropic and OpenAI, joined in support of the U.S. government\u2019s guidance to accelerate the adoption of post-quantum cryptography (PQC). Advances in AI-assisted cryptographic research suggest that organizations should transition to higher security levels of standardized mechanisms where feasible, while accelerating their adoption of PQC. Amazon [\u2026]"
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "BleepingComputer",
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "published": "2026-12-17T01:34:34+00:00",
-      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]"
-    },
-    {
-      "section": "AI \u2014 News & Analysis",
-      "source": "TechCrunch AI",
-      "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "published": "2026-12-17T01:09:22+00:00",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps."
-    },
-    {
-      "section": "AI \u2014 News & Analysis",
-      "source": "TechCrunch AI",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "published": "2026-12-17T00:21:58+00:00",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies\u2019 ability to police their own AI safety practices."
-    },
-    {
-      "section": "Cybersecurity \u2014 Primary",
-      "source": "The Record (Recorded Future)",
-      "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
-      "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
-      "published": "2026-12-17T00:00:00+00:00",
-      "summary": "Critical infrastructure operators in Switzerland reported more cyberattacks in the first two weeks of December than in all of November, the government said Wednesday, blaming the surge at least in part to hackers using AI agents."
-    },
-    {
-      "section": "AI \u2014 Labs & Model Launches",
-      "source": "OpenAI Blog",
-      "title": "PerfectTed is making AI everyone\u2019s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "published": "2026-12-17T00:00:00+00:00",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
-    },
-    {
-      "section": "AI \u2014 News & Analysis",
-      "source": "Simon Willison",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "published": "2026-12-16T23:54:15+00:00",
-      "summary": "Datasette Enrichments (Datasette Advent Day 16)\nDatasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.\nThe latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.\n \n\n\n    Tags: youtube, datasette, enrichments, datasette-agent"
+      "source": "Google Cloud Security",
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+      "published": null,
+      "summary": ""
     }
   ]
 }
