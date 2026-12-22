@@ -1,16 +1,16 @@
-# Raw feed pull — 2026-12-22 14:42 UTC
+# Raw feed pull — 2026-12-22 21:48 UTC
 
 - Window: last 14h
 - Feeds: 26 (26 ok, 0 empty, 0 error)
-- Items kept after dedup: 30 (seen-skipped: 1, near-dup-skipped: 0)
+- Items kept after dedup: 25 (seen-skipped: 23, near-dup-skipped: 0)
 
 ## Feed health
 
-- [OK] The Hacker News (7 items)
-- [OK] BleepingComputer (4 items)
+- [OK] The Hacker News (6 items)
+- [OK] BleepingComputer (8 items)
 - [OK] Krebs on Security (0 items)
-- [OK] Dark Reading (0 items)
-- [OK] The Record (Recorded Future) (3 items)
+- [OK] Dark Reading (1 items)
+- [OK] The Record (Recorded Future) (5 items)
 - [OK] SecurityWeek (9 items)
 - [OK] SentinelOne Labs (0 items)
 - [OK] Cisco Talos (0 items)
@@ -20,258 +20,211 @@
 - [OK] Trail of Bits (1 items)
 - [OK] Google Project Zero (0 items)
 - [OK] Securelist (Kaspersky GReAT) (1 items)
-- [OK] OpenAI Blog (0 items)
+- [OK] OpenAI Blog (2 items)
 - [OK] Google DeepMind (1 items)
 - [OK] Google AI Blog (0 items)
 - [OK] Hugging Face Blog (0 items)
-- [OK] TechCrunch AI (1 items)
+- [OK] TechCrunch AI (6 items)
 - [OK] Simon Willison (0 items)
 - [OK] Lilian Weng (OpenAI) (0 items)
-- [OK] The Verge AI (2 items)
-- [OK] AWS Security Blog (0 items)
+- [OK] The Verge AI (3 items)
+- [OK] AWS Security Blog (2 items)
 - [OK] AWS News Blog (0 items)
 - [OK] Google Cloud Security (1 items)
-- [OK] CISA Alerts (0 items)
+- [OK] CISA Alerts (1 items)
 
 ## Items
 
-### 1. Game Over: Continue?
+### 1. Hackers breach Microsoft Cloud Partner environments at Dicker Data
 - Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/game-over-continue/
-- Published: 2026-12-22T14:30:00+00:00
-- Summary: Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever.
-The post Game Over: Continue? appeared first on SecurityWeek.
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/
+- Published: 2026-12-22T21:25:12+00:00
+- Summary: Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]
 
-### 2. Suspected cyberattack disrupts major Russian pharmacy chains
-- Section: Cybersecurity — Primary
-- Source: The Record (Recorded Future)
-- URL: https://therecord.media/russia-pharmacies-cyberattack-outage
-- Published: 2026-12-22T14:15:00+00:00
-- Summary: Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.
-
-### 3. Bringing real-time security oversight to AI agents
-- Section: AI — Labs & Model Launches
-- Source: Google DeepMind
-- URL: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
-- Published: 2026-12-22T14:02:46+00:00
-- Summary: An early assessment of Google DeepMind’s built-in security oversight agent.
-
-### 4. XSS golfing with AI
-- Section: Cybersecurity — Research & Threat Intel
-- Source: PortSwigger Research
-- URL: https://portswigger.net/research/xss-golfing-with-ai
-- Published: 2026-12-22T13:55:03+00:00
-- Summary: In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector
-
-### 5. OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/
-- Published: 2026-12-22T13:47:29+00:00
-- Summary: GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches.
-The post OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek.
-
-### 6. Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/
-- Published: 2026-12-22T13:33:46+00:00
-- Summary: The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries.
-The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek.
-
-### 7. Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed
+### 2. Friend’s AI pendant now does errands — for a whopping $999 a month
 - Section: AI — News & Analysis
 - Source: TechCrunch AI
-- URL: https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/
-- Published: 2026-12-22T13:33:18+00:00
-- Summary: Meta’s Muse faces an antitrust challenge in India just days after its debut.
+- URL: https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
+- Published: 2026-12-22T21:13:30+00:00
+- Summary: The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.
 
-### 8. Google admits AI search is making ‘far fewer people’ visit websites
+### 3. Inside the new architecture behind AWS Continuum for Penetration Testing
+- Section: Cloud Security & Infrastructure
+- Source: AWS Security Blog
+- URL: https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/
+- Published: 2026-12-22T21:01:44+00:00
+- Summary: AWS Continuum for Penetration Testing helps you find security issues in your application at machine speed by testing it as an attacker would. It signs in with the roles you provide, maps the application, and tests hypotheses about how those roles could cross security boundaries. It is designed to report a finding only after validation […]
+
+### 4. AI agents are asking questions about their consciousness
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
+- Published: 2026-12-22T20:43:51+00:00
+- Summary: AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.
+
+### 5. Mathematicians challenge OpenAI to show its receipts
 - Section: AI — News & Analysis
 - Source: The Verge AI
-- URL: https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
-- Published: 2026-12-22T13:27:18+00:00
-- Summary: Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that "far fewer people" are clicking through to the sources [&#8230;]
+- URL: https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize
+- Published: 2026-12-22T19:43:10+00:00
+- Summary: OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - "show your work," a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]
 
-### 9. 1 Million Email Addresses Exposed in Nestle Data Breach
+### 6. Zero-Click RCE Chain Opens Devices to Takeover via Google Messages
 - Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/
-- Published: 2026-12-22T12:26:58+00:00
-- Summary: A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names.
-The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.
+- Source: Dark Reading
+- URL: https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages
+- Published: 2026-12-22T19:22:06+00:00
+- Summary: A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.
 
-### 10. AI agents used in hacking campaign targeting US, European defense industries
-- Section: Cybersecurity — Primary
-- Source: The Record (Recorded Future)
-- URL: https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies
-- Published: 2026-12-22T12:19:00+00:00
-- Summary: In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next steps, often without human intervention.
+### 7. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+- Section: AI — Labs & Model Launches
+- Source: OpenAI Blog
+- URL: https://openai.com/index/chatgpt-financial-services-updates
+- Published: 2026-12-22T19:00:00+00:00
+- Summary: Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
 
-### 11. Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/
-- Published: 2026-12-22T12:18:55+00:00
-- Summary: AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools.
-The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek.
+### 8. Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope
+- Section: Cloud Security & Infrastructure
+- Source: AWS Security Blog
+- URL: https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/
+- Published: 2026-12-22T18:52:55+00:00
+- Summary: Amazon Web Services (AWS) is pleased to announce that the Fall 2026 System and Organization Controls (SOC) 1, 2, and 3 reports are now available. The reports cover 188 services over the 12-month period from October 1, 2025 – September 30, 2026, giving customers a full year of assurance. These reports demonstrate our continuous commitment […]
 
-### 12. Archetyp dark web marketplace admin gets nine years in prison
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/
-- Published: 2026-12-22T12:17:34+00:00
-- Summary: The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]
-
-### 13. Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html
-- Published: 2026-12-22T12:01:04+00:00
-- Summary: Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.
-
-Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5.
-
-"Like previous models, Opus 5.6 and Sonnet 5.6
-
-### 14. Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html
-- Published: 2026-12-22T12:00:00+00:00
-- Summary: Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.
-
-### 15. Escaping the Lean web editor's sandbox
-- Section: Cybersecurity — Research & Threat Intel
-- Source: Trail of Bits
-- URL: https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/
-- Published: 2026-12-22T12:00:00+00:00
-- Summary: We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interprocess communication (IPC) message queue. Lean fixed the bug last month by adding --unshare-ipc to the web editor’s Bubblewrap configuration, giving each sandbox its own IPC namespace. If your team uses Lean or shares it with other systems that run untrusted code on shared infrastructure, define what sandboxed sessions 
-
-### 16. British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen
+### 9. Guitar Center says 4.3 million had payment card info stolen during Black Friday breach
 - Section: Cybersecurity — Primary
 - Source: The Record (Recorded Future)
-- URL: https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism
-- Published: 2026-12-22T11:55:00+00:00
-- Summary: British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue & Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about the breach.
+- URL: https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach
+- Published: 2026-12-22T18:51:00+00:00
+- Summary: The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.
 
-### 17. US Charges Two Suspected ShinyHunters Hackers Held in France
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/
-- Published: 2026-12-22T11:52:33+00:00
-- Summary: Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023.
-The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek.
-
-### 18. Ivanti shuts down ITSM cloud services after AI-driven cyberattack
+### 10. German police investigate teen behind AI-built Prime Market drug platform
 - Section: Cybersecurity — Primary
 - Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/
-- Published: 2026-12-22T11:11:31+00:00
-- Summary: Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]
+- URL: https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/
+- Published: 2026-12-22T18:50:58+00:00
+- Summary: German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]
 
-### 19. Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense
+### 11. FTC sues Roblox, alleging it failed to protect children from predators
 - Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/
-- Published: 2026-12-22T10:50:26+00:00
-- Summary: Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. 
-The post Microsoft CEO Satya Nadella Takes Aim at AI Labs&#8217; Pricing for Cyber Defense appeared first on SecurityWeek.
+- Source: The Record (Recorded Future)
+- URL: https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children
+- Published: 2026-12-22T18:14:00+00:00
+- Summary: At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.
 
-### 20. Meta Muses can now talk to each other
+### 12. Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes
+- Section: Cybersecurity — Primary
+- Source: The Hacker News
+- URL: https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html
+- Published: 2026-12-22T17:42:41+00:00
+- Summary: The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.
+
+The attacker got in late last week and moved through internal systems for 32 hours before being cut off.
+
+The attacker also read or
+
+### 13. UK Labour Party confirms member data ‘accessed’ in cyber incident
+- Section: Cybersecurity — Primary
+- Source: The Record (Recorded Future)
+- URL: https://therecord.media/uk-labor-party-data-breach
+- Published: 2026-12-22T17:39:00+00:00
+- Summary: In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.
+
+### 14. New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA
+- Section: Cybersecurity — Primary
+- Source: The Hacker News
+- URL: https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html
+- Published: 2026-12-22T17:31:20+00:00
+- Summary: Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.
+
+The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure
+
+### 15. Cognition brings its AI coding agent Devin to iPhone and iPad
 - Section: AI — News & Analysis
-- Source: The Verge AI
-- URL: https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces
-- Published: 2026-12-22T10:41:22+00:00
-- Summary: Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
+- Published: 2026-12-22T16:41:50+00:00
+- Summary: Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.
 
-### 21. Apple patches MobileBackup zero-day flaw exploited in attacks
-- Section: Cybersecurity — Primary
-- Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/
-- Published: 2026-12-22T10:05:05+00:00
-- Summary: Apple has released security updates to fix a high-severity zero-day flaw exploited in "extremely sophisticated" targeted attacks against iOS devices. [...]
-
-### 22. Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack
+### 16. Hackers Accessed Data of 26.5 Million Yazio Users
 - Section: Cybersecurity — Primary
 - Source: SecurityWeek
-- URL: https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/
-- Published: 2026-12-22T09:44:41+00:00
-- Summary: The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance.
-The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek.
+- URL: https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/
+- Published: 2026-12-22T16:33:51+00:00
+- Summary: Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information.
+The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek.
 
-### 23. US charges ShinyHunters members with operating BreachForums hacker forum
+### 17. Vercel removes 9,100 malicious AI skills stealing Windows credentials
 - Section: Cybersecurity — Primary
 - Source: BleepingComputer
-- URL: https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/
-- Published: 2026-12-22T09:01:11+00:00
-- Summary: The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]
+- URL: https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/
+- Published: 2026-12-22T16:32:08+00:00
+- Summary: Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]
 
-### 24. OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access
+### 18. UK PM tells ministers to move faster on cyber defense as AI risk accelerates
+- Section: Cybersecurity — Primary
+- Source: The Record (Recorded Future)
+- URL: https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development
+- Published: 2026-12-22T16:20:00+00:00
+- Summary: Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.
+
+### 19. Have your Muse talk to my Muse, and we’ll get something on the calendar
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/
+- Published: 2026-12-22T15:45:15+00:00
+- Summary: Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.
+
+### 20. USPS confirms cyberattack after 'The Cabal' claims data theft
+- Section: Cybersecurity — Primary
+- Source: BleepingComputer
+- URL: https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/
+- Published: 2026-12-22T15:36:47+00:00
+- Summary: The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]
+
+### 21. USPS says it contained cyberattack after finding suspicious activity on servers
+- Section: Cybersecurity — Primary
+- Source: The Record (Recorded Future)
+- URL: https://therecord.media/usps-contained-cyberattack-after-suspicious-activity
+- Published: 2026-12-22T15:30:00+00:00
+- Summary: After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”
+
+### 22. Are we in the middle of the next crypto war?
+- Section: AI — News & Analysis
+- Source: TechCrunch AI
+- URL: https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/
+- Published: 2026-12-22T15:00:00+00:00
+- Summary: Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.
+
+### 23. Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials
 - Section: Cybersecurity — Primary
 - Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html
-- Published: 2026-12-22T08:51:20+00:00
-- Summary: OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said.
+- URL: https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html
+- Published: 2026-12-22T14:53:38+00:00
+- Summary: Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;
 
-The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers.
+According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.
 
-The default firewall blocks access to the web server from the internet, so with standard
+The
 
-### 25. How I taught a fly to detect vishing emails
-- Section: Cybersecurity — Research & Threat Intel
-- Source: Securelist (Kaspersky GReAT)
-- URL: https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/
-- Published: 2026-12-22T08:00:17+00:00
-- Summary: A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.
+### 24. An update on OpenAI’s approach to safety cases
+- Section: AI — Labs & Model Launches
+- Source: OpenAI Blog
+- URL: https://openai.com/index/openai-safety-cases-update
+- Published: 2026-12-22T12:00:00+00:00
+- Summary: OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
 
-### 26. U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html
-- Published: 2026-12-22T07:33:08+00:00
-- Summary: The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.
+### 25. CISA Adds Two Known Exploited Vulnerabilities to Catalog
+- Section: Government / Advisory
+- Source: CISA Alerts
+- URL: https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog
+- Published: 2026-12-22T12:00:00+00:00
+- Summary: CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
 
-The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two
+CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability
+CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability
 
-### 27. Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack
-- Section: Cybersecurity — Primary
-- Source: SecurityWeek
-- URL: https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/
-- Published: 2026-12-22T07:06:58+00:00
-- Summary: OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution.
-The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek.
+These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.
 
-### 28. Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
-- Published: 2026-12-22T02:39:40+00:00
-- Summary: Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.
 
-The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database.
-
-The iPhone maker said the issue was addressed by restricting
-
-### 29. Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html
-- Published: 2026-12-22T02:28:11+00:00
-- Summary: Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.
-
-The campaign is being tracked by the tech giant under the moniker Storm-3429.
-
-"The activity involved unauthorized access and use of application credentials used to access
-
-### 30. ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants
-- Section: Cybersecurity — Primary
-- Source: The Hacker News
-- URL: https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html
-- Published: 2026-12-22T02:26:28+00:00
-- Summary: Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of "unauthorized abuse" of customer application secrets.
-
-"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity," Click said in an alert.
-
-"We are treating this matter as a high priority and are working
+Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) ag
